@@ -9,7 +9,7 @@
   <link rel="stylesheet" href="../styles/header.css">
   <link rel="stylesheet" href="../styles/footer.css">
   <link rel="stylesheet" href="../styles/domaines.css">
-  <script src="../scripts/project-order.js" defer></script>
+  <script src="../scripts/project-order.js?v=3" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#contenu-principal">Aller au contenu principal</a>
@@ -26,6 +26,7 @@
         <div class="dropdown-menu">
           <a href="../projets.html">Tous les projets</a>
           <a href="../domaines/motiondesign.html">Motion design</a>
+          <a href="../projets/rendus-motion-design.html">Rendus motion design</a>
           <a href="../domaines/communication.html">Communication, design et direction artistique</a>
           <a href="../domaines/audiovisuel.html">Audiovisuel et Montage Vidéo</a>
         </div>
@@ -43,11 +44,51 @@
     <section class="domain-hero">
       <span class="article-tag">Domaine</span>
       <h1>Motion Design</h1>
-      
     </section>
 
-    <!-- LISTE DES PROJETS -->
-    <section class="projects-grid">
+    <section class="motion-domain-presentation" aria-labelledby="titre-presentation-motion">
+      <div>
+        <span class="article-tag">Présentation</span>
+        <h2 id="titre-presentation-motion">Motion designs modernes</h2>
+        <p>Une sélection de recherches graphiques et animées.</p>
+      </div>
+      <a class="project-video-card" href="https://youtu.be/x8oQcbzgobg" target="_blank" rel="noopener noreferrer">
+        <img src="https://img.youtube.com/vi/x8oQcbzgobg/hqdefault.jpg" alt="Présentation vidéo de Motion designs modernes" loading="lazy">
+        <span>Voir la vidéo de présentation</span>
+      </a>
+    </section>
+
+    <section class="projects-grid" aria-label="Rendus motion design">
+      <article class="project-card project-card--featured project-card--recent" aria-labelledby="titre-rendus-motion">
+        <div class="project-info">
+          <div class="project-header">
+            <h2 id="titre-rendus-motion">Rendus motion design</h2>
+          </div>
+          <a href="../projets/rendus-motion-design.html" class="project-link">Voir les rendus →</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="projects-grid projects-grid--recent" aria-label="Projets de motion design classés par date">
+      <article class="project-card project-card--featured project-card--recent">
+        <div class="project-image">
+          <a class="project-video-card" href="https://youtu.be/x8oQcbzgobg" target="_blank" rel="noopener noreferrer">
+            <img src="https://img.youtube.com/vi/x8oQcbzgobg/hqdefault.jpg" alt="Aperçu de Motion designs modernes" loading="lazy">
+            <span>Voir les expérimentations sur YouTube</span>
+          </a>
+        </div>
+        <div class="project-info">
+          <div class="project-header">
+            <span class="project-date">Novembre 2026 — cette semaine</span>
+            <h2>Motion designs modernes</h2>
+          </div>
+          <div class="project-consigne">
+            <strong>Projet récent :</strong> Une série de motion designs modernes que je continue à développer.
+          </div>
+          <p class="project-description">Je développe des motion designs modernes, graphiques et dynamiques, et je suis en train d’en créer d’autres dans le même style.</p>
+          <a href="../projets/experimentations-motion-design.html" class="project-link">Voir le projet complet →</a>
+        </div>
+      </article>
       <article class="project-card">
         <div class="project-image">
           <iframe
@@ -59,7 +100,7 @@
         </div>
         <div class="project-info">
           <div class="project-header">
-            <span class="project-date">2026</span>
+            <span class="project-date">Octobre 2026</span>
             <h2>À la volée</h2>
           </div>
           <div class="project-consigne">
@@ -69,6 +110,32 @@
             J’ai réalisé le motion design de fin du film dans le cadre d’un court métrage de course-poursuite.
           </p>
           <a href="../projets/a-la-volee.html" class="project-link">Voir le projet complet →</a>
+        </div>
+      </article>
+
+      <!-- PROJET : PRINT SYSTEM -->
+      <article class="project-card">
+        <div class="project-image">
+          <a class="project-video-card" href="https://youtube.com/shorts/fMOh3gBI8IU?feature=share" target="_blank" rel="noopener noreferrer">
+            <img src="https://img.youtube.com/vi/fMOh3gBI8IU/hqdefault.jpg" alt="Motion design Print System" loading="lazy">
+            <span>Voir le motion design sur YouTube</span>
+          </a>
+        </div>
+        <div class="project-info">
+          <div class="project-header">
+            <span class="project-date">Juin 2026</span>
+            <h2>Print System — Habillage & Motion corporate</h2>
+          </div>
+          
+          <div class="project-consigne">
+            <strong>Consigne / Pitch :</strong> Produire des contenus animés dynamiques pour la communication digitale et les présentations de l'entreprise Print System.
+          </div>
+          
+          <p class="project-description">
+            Création d'éléments graphiques vectoriels en mouvement, d'animations de logos et de vidéos explicatives pour renforcer l'image de marque de l'entreprise.
+          </p>
+          
+          <a href="../projets/print-system.html" class="project-link">Voir le projet complet →</a>
         </div>
       </article>
 
@@ -82,7 +149,7 @@
         </div>
         <div class="project-info">
           <div class="project-header">
-            <span class="project-date">2026</span>
+            <span class="project-date">Avril 2026</span>
             <h2>Tiny Thieves — Motion design</h2>
           </div>
           <div class="project-consigne">
@@ -205,32 +272,6 @@
         </div>
       </article>
 
-      <!-- PROJET 5 : PRINT SYSTEM -->
-      <article class="project-card">
-        <div class="project-image">
-          <a class="project-video-card" href="https://youtube.com/shorts/fMOh3gBI8IU?feature=share" target="_blank" rel="noopener noreferrer">
-            <img src="https://img.youtube.com/vi/fMOh3gBI8IU/hqdefault.jpg" alt="Motion design Print System" loading="lazy">
-            <span>Voir le motion design sur YouTube</span>
-          </a>
-        </div>
-        <div class="project-info">
-          <div class="project-header">
-            <span class="project-date">Juin 2026</span>
-            <h2>Print System — Habillage & Motion corporate</h2>
-          </div>
-          
-          <div class="project-consigne">
-            <strong>Consigne / Pitch :</strong> Produire des contenus animés dynamiques pour la communication digitale et les présentations de l'entreprise Print System.
-          </div>
-          
-          <p class="project-description">
-            Création d'éléments graphiques vectoriels en mouvement, d'animations de logos et de vidéos explicatives pour renforcer l'image de marque de l'entreprise.
-          </p>
-          
-          <a href="../projets/print-system.html" class="project-link">Voir le projet complet →</a>
-        </div>
-      </article>
-
     </section>
 
   </main>
@@ -242,6 +283,7 @@
         <h4>Projets</h4>
         <a href="../projets.html">Tous les projets</a>
         <a href="../domaines/motiondesign.html">Motion Design</a>
+        <a href="../projets/rendus-motion-design.html">Rendus motion design</a>
         <a href="../domaines/communication.html">Communication & Design</a>
         <a href="../domaines/audiovisuel.html">Audiovisuel et Montage Vidéo</a>
       </div>

@@ -17,28 +17,20 @@
     decembre: 12
   };
 
-  function dateValue(card, index) {
+  function dateValue(card) {
     const dateText = card.querySelector(".project-date")?.textContent.trim().toLowerCase() || "";
-    if (dateText.includes("continu") || dateText.includes("en cours")) {
-      return [Infinity, Infinity, index];
-    }
-
-    const yearMatch = dateText.match(/\b(20\d{2})\b/);
-    const year = yearMatch ? Number(yearMatch[1]) : 0;
-    const month = Object.entries(monthOrder).find(([name]) => dateText.includes(name));
-    return [year, month ? month[1] : 0, index];
+    const yearMatches = [...dateText.matchAll(/\b(20\d{2})\b/g)];
+    const year = yearMatches.length ? Number(yearMatches[yearMatches.length - 1][1]) : 0;
+    const monthEntry = Object.entries(monthOrder).find(([name]) => dateText.includes(name));
+    const month = monthEntry ? monthEntry[1] : 0;
+    return (year * 100) + month;
   }
 
   document.querySelectorAll(".projects-grid").forEach((grid) => {
-    const cards = [...grid.querySelectorAll(":scope > .project-card")];
+    const cards = [...grid.children].filter((child) => child.classList.contains("project-card"));
     cards
-      .map((card, index) => ({ card, value: dateValue(card, index) }))
-      .sort((a, b) => {
-        for (let i = 0; i < 2; i += 1) {
-          if (a.value[i] !== b.value[i]) return b.value[i] - a.value[i];
-        }
-        return a.value[2] - b.value[2];
-      })
+      .map((card, index) => ({ card, value: dateValue(card), index }))
+      .sort((a, b) => b.value - a.value || a.index - b.index)
       .forEach(({ card }) => grid.appendChild(card));
   });
 })();

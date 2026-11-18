@@ -17,6 +17,23 @@ section:last-of-type {
 }
 
 /* --- SECTION NOUVEAU PROJET --- */
+.rendus-motion-link {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+}
+
+.rendus-motion-arrow {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 8px 0;
+  color: #012095;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
 #nouveau-projet {
   display: grid;
   grid-template-columns: minmax(240px, 0.8fr) minmax(0, 1.2fr);
