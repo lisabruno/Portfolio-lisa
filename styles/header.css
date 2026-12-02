@@ -1,15 +1,6 @@
 /* --- HEADER --- */
-header, .topbar {
-  position: relative;
-  width: 100%;
-  max-width: none;
-  margin: 0;
-  padding-top: 30px;
-  padding-bottom: 30px;
-  padding-left: 0;
-  padding-right: 0;
-  background-color: #012095;
-  background-image:
+:root {
+  --starfield-background:
     url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 100'%3E%3Cg fill='%23fff681'%3E%3Cpath d='M80 18l3 9 9 3-9 3-3 9-3-9-9-3 9-3z'/%3E%3Cpath d='M330 76l3 9 9 3-9 3-3 9-3-9-9-3 9-3z'/%3E%3Cpath d='M820 28l4 11 11 4-11 4-4 11-4-11-11-4 11-4z'/%3E%3C/g%3E%3Cg fill='white'%3E%3Cpath d='M205 65l3 8 8 3-8 3-3 8-3-8-8-3 8-3z'/%3E%3Cpath d='M570 18l3 8 8 3-8 3-3 8-3-8-8-3 8-3z'/%3E%3Cpath d='M940 72l3 8 8 3-8 3-3 8-3-8-8-3 8-3z'/%3E%3C/g%3E%3C/svg%3E"),
     radial-gradient(circle at 8% 28%, rgba(255, 255, 255, 0.95) 0 2px, transparent 3px),
     radial-gradient(circle at 21% 72%, rgba(255, 246, 129, 0.95) 0 3px, transparent 4px),
@@ -24,6 +15,19 @@ header, .topbar {
     radial-gradient(circle at 84% 55%, #fff681 0 3px, transparent 4px),
     radial-gradient(circle at 97% 16%, rgba(255, 255, 255, 0.9) 0 1px, transparent 2px),
     linear-gradient(180deg, #012095 0%, #012cc9 100%);
+}
+
+header, .topbar {
+  position: relative;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding-top: 30px;
+  padding-bottom: 30px;
+  padding-left: 0;
+  padding-right: 0;
+  background-color: #012095;
+  background-image: var(--starfield-background);
   background-size: 100% 100%, auto, auto, auto, auto, auto, auto, auto, auto, auto, auto, auto, auto;
   background-position: 0 0, 0 0, 0 0, 0 0, 0 0, 0 0, 0 0, 0 0, 0 0, 0 0, 0 0, 0 0, 0 0;
   background-repeat: no-repeat;
@@ -34,7 +38,7 @@ header::after, .topbar::after {
   content: "";
   display: block;
   height: 2px;
-  background: linear-gradient(90deg, #72a9ff, #012095);
+  background: linear-gradient(90deg, #2c428f, #809cd1);
   position: absolute;
   bottom: 0;
   left: calc(-50vw + 50%);
@@ -454,5 +458,138 @@ header nav .nav-dropdown summary::-webkit-details-marker,
 
   .header-container nav {
     margin: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .header-container {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .header-brand {
+    flex-direction: row;
+    flex: 0 0 auto;
+  }
+
+  header nav {
+    flex-direction: row;
+    flex: 1 1 auto;
+    justify-content: flex-end;
+    width: auto;
+    gap: 6px;
+    padding: 0;
+    text-align: right;
+  }
+
+  .topbar {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    padding: 18px 16px;
+    text-align: left;
+  }
+
+  .topbar .brand {
+    margin-right: auto;
+  }
+
+  .topbar .nav-links {
+    flex-direction: row;
+    flex: 1 1 auto;
+    justify-content: flex-end;
+    width: auto;
+    gap: 6px;
+  }
+
+  header nav > a,
+  header nav > .nav-dropdown > summary,
+  .nav-links > a,
+  .nav-links > .nav-dropdown > summary {
+    min-height: 44px;
+    padding: 7px 10px;
+    font-size: 0.86rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .header-container {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .header-brand {
+    justify-content: center;
+    width: 100%;
+  }
+
+  header nav {
+    flex: 1 1 100%;
+    justify-content: center;
+    width: 100%;
+    text-align: center;
+  }
+
+  .topbar {
+    justify-content: center;
+  }
+
+  .topbar .brand {
+    margin-right: 0;
+  }
+
+  .topbar .nav-links {
+    flex: 1 1 100%;
+    justify-content: center;
+    width: 100%;
+  }
+
+  .nav-dropdown summary {
+    min-width: 0 !important;
+    gap: 6px;
+    padding: 7px 10px !important;
+  }
+
+  .nav-dropdown summary::before {
+    display: none;
+  }
+}
+
+header nav > a:not(.site-cv-button):not(.site-contact-button),
+header nav > .nav-dropdown > summary,
+.nav-links > a:not(.site-cv-button):not(.site-contact-button),
+.nav-links > .nav-dropdown > summary {
+  border-color: transparent;
+  border-radius: 6px;
+  background: transparent;
+  box-shadow: none;
+}
+
+header nav > a:not(.site-cv-button):not(.site-contact-button):hover,
+header nav > a:not(.site-cv-button):not(.site-contact-button):focus-visible,
+header nav > .nav-dropdown > summary:hover,
+header nav > .nav-dropdown > summary:focus-visible,
+.nav-links > a:not(.site-cv-button):not(.site-contact-button):hover,
+.nav-links > a:not(.site-cv-button):not(.site-contact-button):focus-visible,
+.nav-links > .nav-dropdown > summary:hover,
+.nav-links > .nav-dropdown > summary:focus-visible {
+  background: rgba(255, 255, 255, 0.14);
+  filter: none;
+  transform: none;
+}
+
+@media (max-width: 600px) {
+  .nav-dropdown summary {
+    border-color: transparent !important;
+    background: transparent !important;
+  }
+
+  .nav-dropdown summary:hover,
+  .nav-dropdown summary:focus-visible,
+  .nav-dropdown[open] summary {
+    background: rgba(255, 255, 255, 0.14) !important;
   }
 }

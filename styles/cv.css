@@ -130,10 +130,11 @@ img {
 .profile-photo {
   display: block;
   width: 120px;
-  height: 120px;
-  object-fit: cover;
+  height: auto;
+  max-height: 180px;
+  object-fit: contain;
   border: 3px solid rgba(255, 255, 255, 0.85);
-  border-radius: 50%;
+  border-radius: 8px;
 }
 
 .header-text {
@@ -194,6 +195,21 @@ img {
   box-shadow: none;
 }
 
+.cv-reveal {
+  position: relative;
+}
+
+html.has-cv-reveal .cv-reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.65s ease, transform 0.65s ease;
+}
+
+html.has-cv-reveal .cv-reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
 .cv-section:last-child {
   border-bottom: none;
   border-image: none;
@@ -236,6 +252,12 @@ img {
 
 .entry-title {
   font-weight: 600;
+}
+
+.entry-title[href] {
+  text-decoration: underline;
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.16em;
 }
 
 .entry-desc {
@@ -320,6 +342,12 @@ img {
     display: none !important;
   }
 
+  .cv-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
   body {
     background-color: #ffffff;
     -webkit-print-color-adjust: exact;
@@ -338,4 +366,12 @@ img {
 }
 .btn-print {
   min-height: 44px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.has-cv-reveal .cv-reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
 }

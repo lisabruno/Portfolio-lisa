@@ -220,3 +220,84 @@
     padding: 22px;
   }
 }
+
+.contact-page {
+  max-width: 1000px;
+  padding: clamp(32px, 5vw, 64px) clamp(18px, 3vw, 32px);
+}
+
+.contact-hero {
+  margin-bottom: 28px;
+  padding-bottom: 28px;
+  background-image: linear-gradient(90deg, #2c428f, #809cd1);
+  background-position: bottom;
+  background-size: 100% 1px;
+  background-repeat: no-repeat;
+  text-align: left;
+}
+
+.contact-hero h1 {
+  color: #012095;
+  letter-spacing: -0.035em;
+}
+
+.contact-hero p {
+  margin: 0;
+  color: #43516c;
+}
+
+.contact-details-large {
+  max-width: none;
+  margin: 0;
+  padding: 12px 0 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.contact-details-large h2 {
+  margin-bottom: 12px;
+  color: #012095;
+  font-size: clamp(1.45rem, 3vw, 1.9rem);
+}
+
+.contact-details-large .contact-list {
+  gap: 0;
+}
+
+.contact-details-large .contact-list li {
+  display: grid;
+  grid-template-columns: minmax(150px, 0.4fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 16px;
+  padding: 14px 0;
+  border: 0;
+  border-bottom: 1px solid transparent;
+  border-image: linear-gradient(90deg, #2c428f, #809cd1) 1;
+}
+
+.contact-details-large .contact-list li:last-child {
+  border-bottom: 0;
+  border-image: none;
+}
+
+.contact-details-large .contact-list strong {
+  color: #012095;
+}
+
+.contact-details-large .contact-list a {
+  color: #012095;
+  font-size: clamp(1rem, 2vw, 1.25rem);
+}
+
+@media (max-width: 520px) {
+  .contact-page {
+    padding-top: 32px;
+  }
+
+  .contact-details-large .contact-list li {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+}

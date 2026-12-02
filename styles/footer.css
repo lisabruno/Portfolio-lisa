@@ -42,7 +42,7 @@ footer::before, .article-footer::before {
   content: "";
   display: block;
   height: 2px;
-  background: linear-gradient(90deg, #72a9ff, #012095);
+  background: linear-gradient(90deg, #2c428f, #809cd1);
   position: absolute;
   top: 0;
   left: calc(-50vw + 50%);
@@ -129,5 +129,44 @@ footer::after, .article-footer::after {
   .article-footer {
     flex-direction: column;
     gap: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-columns,
+  .article-footer {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 18px;
+    text-align: center;
+  }
+
+  .footer-col {
+    flex: 1 1 150px;
+    min-width: 0;
+    max-width: 240px;
+  }
+
+  .footer-col a {
+    justify-content: center;
+    overflow-wrap: anywhere;
+  }
+
+  .article-footer {
+    padding-right: 16px;
+    padding-left: 16px;
+  }
+}
+
+@media (max-width: 420px) {
+  .footer-columns,
+  .article-footer {
+    gap: 14px 8px;
+  }
+
+  .footer-col {
+    flex-basis: 135px;
   }
 }

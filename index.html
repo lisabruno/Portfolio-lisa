@@ -15,18 +15,24 @@
   <!-- 1. Header en ligne -->
   <header>
     <div class="header-container">
-      <div class="header-brand"><p>Lisa Bruno</p></div>
+      <div class="header-brand"><h1>Lisa Bruno</h1></div>
       
       <nav aria-label="Navigation principale">
         <a href="index.html" aria-current="page">Accueil</a>
         <details class="nav-dropdown">
           <summary>Projets</summary>
           <div class="dropdown-menu">
-            <a href="projets.html">Tous les projets</a>
             <a href="domaines/motiondesign.html">Motion design</a>
-            <a href="projets/rendus-motion-design.html">Rendus motion design</a>
             <a href="domaines/communication.html">Communication, design et direction artistique</a>
-            <a href="domaines/audiovisuel.html">Audiovisuel et Montage Vidéo</a>
+          </div>
+        </details>
+        <details class="nav-dropdown">
+          <summary>Bénévolat</summary>
+          <div class="dropdown-menu">
+            <a href="benevolat.html">Team Divergentes</a>
+            <a href="domaines/koda.html">Koda</a>
+            <a href="benevolat.html">ANJ</a>
+            <a href="benevolat.html">Sunrise studio</a>
           </div>
         </details>
         <a href="quisuisje.html">À propos</a>
@@ -37,81 +43,35 @@
   </header>
 
   <main id="contenu-principal">
-    <section class="rendus-motion-link">
-      <a class="rendus-motion-arrow" href="projets/rendus-motion-design.html">Voir tous les motions design en 1 page</a>
+    <section class="rendus-motion-link" aria-label="Tous les motion designs">
+      <a class="rendus-motion-arrow" href="domaines/motiondesign.html">Tous les motion design</a>
     </section>
 
-    <!-- 2. Section Nouveau Projet -->
-    <section id="nouveau-projet" aria-labelledby="titre-nouveau-projet">
-      <div class="nouveau-projet-video">
-        <iframe
-          src="https://www.youtube-nocookie.com/embed/w15TtbTtNSk"
-          title="Motion design réalisé par Lisa pour le court métrage À la volée"
-          loading="lazy"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          allowfullscreen></iframe>
-      </div>
-      <div class="nouveau-projet-content">
-        <span class="article-tag">Projet récent</span>
-        <h1 id="titre-nouveau-projet">Mon portfolio</h1>
-        <h2>À la volée</h2>
-        <p>J’ai réalisé le motion design de fin d’un court métrage de course-poursuite.</p>
-        <a class="btn primary" href="projets/a-la-volee.html">Découvrir le projet</a>
+    <section id="domaines" aria-labelledby="titre-domaines">
+      <div class="domaines-grid">
+        <article><a href="domaines/motiondesign.html"><h3>Motion Design</h3></a></article>
+        <article><a href="domaines/communication.html"><h3>Communication, design et direction artistique</h3></a></article>
       </div>
     </section>
 
-  <!-- 3. Section À propos -->
-  <section id="a-propos" aria-labelledby="titre-a-propos">
-    <div class="a-propos-content">
-      <h2 id="titre-a-propos">À propos de moi</h2>
-      <p>Je suis Lisa Bruno, étudiante en MMI et créatrice visuelle. Je crée des identités visuelles, des animations et des vidéos pour des projets qui veulent être beaux, clairs et mémorables.</p>
-    </div>
-    <figure class="a-propos-photo">
-      <img src="assets/images/portrait-lisa-bruno.webp" alt="Lisa Bruno">
-    </figure>
-  </section>
+    <section class="benevolat-section" aria-labelledby="titre-benevolat">
+      <h2 id="titre-benevolat">Je suis actuellement bénévole dans plusieurs projets</h2>
+      <ul>
+        <li id="benevolat-team-divergente"><strong>Team Divergentes</strong><span>Motion designer et graphiste</span></li>
+        <li id="benevolat-koda"><strong>Koda</strong><span>Motion designer et graphiste</span></li>
+        <li id="benevolat-anj"><strong>ANJ</strong><span>Motion designer et communicante</span></li>
+        <li id="benevolat-sunrise"><strong>Sunrise studio</strong><span>Graphiste jeu vidéo, motion designer et communicante</span></li>
+      </ul>
+    </section>
 
-  <!-- 4. Section Domaines de projets (Titre centré) -->
-  <section id="domaines" aria-labelledby="titre-domaines">
-    <h2 id="titre-domaines">Mes domaines</h2>
-    
-    <div class="domaines-grid">      
-      <article>
-        <h3>Communication, design, Direction Artistique</h3>
-        <div class="domain-project-preview domain-project-preview--pair" aria-label="Aperçu du projet Bleu Nuit">
-          <img src="assets/projects/bleu-nuit/affiche.webp" alt="Affiche du projet Bleu Nuit" loading="lazy">
-          <img src="assets/projects/bleu-nuit/flyer.webp" alt="Flyer du projet Bleu Nuit" loading="lazy">
-        </div>
-        <p>Identité visuelle, branding et visuels clairs pour des marques qui veulent se distinguer.</p>
-        <a href="domaines/communication.html">Voir les projets</a>
-      </article>
-      <article>
-        <h3>Motion Design</h3>
-        <div class="domain-project-preview">
-          <iframe
-            src="https://www.youtube-nocookie.com/embed/w15TtbTtNSk"
-            title="Aperçu du motion design À la volée"
-            loading="lazy"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            allowfullscreen></iframe>
-        </div>
-        <p>Animation 2D/3D, storytelling visuel et éléments graphiques en mouvement.</p>
-        <div class="domain-links">
-          <a href="domaines/motiondesign.html">Voir les projets</a>
-          <a href="projets/rendus-motion-design.html">Voir les rendus</a>
-        </div>
-      </article>
-
-      <article>
-        <h3>Audiovisuel et Montage Vidéo</h3>
-        <div class="domain-project-preview">
-          <img src="assets/projects/photographies/lecture/2.webp" alt="Aperçu du projet Photographies" loading="lazy">
-        </div>
-        <p>Montage, réalisation et création de vidéos faciles à suivre et agréables à regarder.</p>
-        <a href="domaines/audiovisuel.html">Voir les projets</a>
-      </article>
-
-    </div>
+    <section id="a-propos" aria-labelledby="titre-a-propos">
+      <div class="a-propos-content">
+        <h2 id="titre-a-propos">À propos de moi</h2>
+        <p>Je suis Lisa Bruno, étudiante en MMI et créatrice visuelle. Je crée des identités visuelles, des animations et des vidéos pour des projets qui veulent être beaux, clairs et mémorables.</p>
+      </div>
+      <figure class="a-propos-photo">
+        <img src="assets/images/portrait-lisa-bruno.webp" alt="Lisa Bruno" loading="lazy" decoding="async">
+      </figure>
     </section>
   </main>
 
@@ -120,11 +80,9 @@
     <div class="footer-columns">
       <div class="footer-col">
         <h4>Projets</h4>
-        <a href="projets.html">Tous les projets</a>
         <a href="domaines/motiondesign.html">Motion Design</a>
-        <a href="projets/rendus-motion-design.html">Rendus motion design</a>
         <a href="domaines/communication.html">Communication, design et direction artistique</a>
-        <a href="domaines/audiovisuel.html">Audiovisuel et Montage Vidéo</a>
+        <a href="domaines/koda.html">Koda</a>
       </div>
 
       <div class="footer-col">

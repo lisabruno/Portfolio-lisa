@@ -14,6 +14,7 @@
   <link rel="stylesheet" href="styles/header.css">
   <link rel="stylesheet" href="styles/footer.css">
   <link rel="stylesheet" href="styles/cv.css">
+  <script src="scripts/cv-scroll-reveal.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#contenu-principal">Aller au contenu principal</a>
@@ -29,10 +30,17 @@
       <details class="nav-dropdown">
         <summary>Projets</summary>
         <div class="dropdown-menu">
-          <a href="projets.html">Tous les projets</a>
           <a href="domaines/motiondesign.html">Motion design</a>
           <a href="domaines/communication.html">Communication, design et direction artistique</a>
-          <a href="domaines/audiovisuel.html">Audiovisuel et Montage Vidéo</a>
+        </div>
+      </details>
+      <details class="nav-dropdown">
+        <summary>Bénévolat</summary>
+        <div class="dropdown-menu">
+          <a href="benevolat.html">Team Divergentes</a>
+          <a href="domaines/koda.html">Koda</a>
+          <a href="benevolat.html">ANJ</a>
+          <a href="benevolat.html">Sunrise studio</a>
         </div>
       </details>
       <a href="quisuisje.html">À propos</a>
@@ -51,17 +59,17 @@
   <main id="contenu-principal" class="cv-page">
     
     <!-- EN-TÊTE DU CV -->
-    <section class="cv-header">
+    <section class="cv-header cv-reveal">
       <div class="header-content">
         <div class="photo-wrapper">
-          <img class="profile-photo" src="assets/images/portrait-lisa-bruno.webp" alt="Portrait de Lisa Bruno">
+          <img class="profile-photo" src="assets/images/portrait-lisa-bruno.webp" alt="Portrait de Lisa Bruno" decoding="async">
         </div>
         <div class="header-text">
-          <h1 class="main-title">Recherche d'un stage dès le 19 avril et d'une alternance</h1>
+          <h1 class="main-title">Je recherche un stage en motion design dès le 19 avril et une alternance</h1>
           <p class="sub-title">Lisa Bruno, étudiante en 2e année de BUT MMI</p>
           
           <div class="contact-line">
-            <span>Portfolio : <a href="https://lisabruno.github.io/Portfolio-Lisa-Bruno" target="_blank" rel="noopener noreferrer">lisabruno.github.io/Portfolio-Lisa-Bruno <span class="sr-only">(ouvre un nouvel onglet)</span></a></span>
+            <span>Portfolio : <a href="lisabruno.fr" target="_blank" rel="noopener noreferrer">lisabruno.fr <span class="sr-only">(ouvre un nouvel onglet)</span></a></span>
             <span class="sep">•</span>
             <span>Téléphone: <a href="tel:0631019449">06.31.01.94.49</a></span>
             <span class="sep">•</span>
@@ -69,24 +77,23 @@
           </div>
 
           <div class="modalites">
-            <p><strong>Modalités d'alternance :</strong> à partir de maintenant ou de septembre prochain, 70% entreprise et 30% en cours</p>
-            <p><strong>Modalités de stage :</strong> minimum 11 semaines, rémunéré</p>
+            <p><strong>Alternance :</strong> disponible dès maintenant, avec un rythme de 70 % en entreprise et 30 % en cours.</p>
+            <p><strong>Stage :</strong> minimum 11 semaines, rémunéré.</p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- SECTION FORMATION -->
-    <section class="cv-section">
+    <section class="cv-section cv-reveal">
       <h2 class="section-heading">Formation</h2>
       
       <div class="entry">
         <div class="entry-header">
           <span class="entry-date">2025 - Aujourd'hui</span>
           <span class="entry-divider">|</span>
-          <span class="entry-title">IUT Bordeaux Montaigne - Bachelor Universitaire Technologique Métiers du Multimédia et de l'Internet (BUT MMI)</span>
+          <span class="entry-title">IUT Bordeaux Montaigne - Bachelor Universitaire de Technologie Métiers du Multimédia et de l'Internet (BUT MMI), parcours Création</span>
         </div>
-        <p class="entry-desc">Création, Communication, Développement. Un vrai couteau suisse !</p>
       </div>
 
       <div class="entry">
@@ -99,7 +106,7 @@
     </section>
 
     <!-- SECTION EXPÉRIENCES PROFESSIONNELLES -->
-    <section class="cv-section">
+    <section class="cv-section cv-reveal">
       <h2 class="section-heading">Expériences professionnelles</h2>
 
       <div class="entry">
@@ -117,7 +124,7 @@
         <div class="entry-header">
           <span class="entry-date">Juin 2026</span>
           <span class="entry-divider">|</span>
-          <span class="entry-title">Stage en communication - Print System</span>
+          <a class="entry-title" href="projets/print-system.html">Stage en communication - Print System</a>
         </div>
         <ul class="entry-bullets">
           <li>Stratégie de communication et Analyse social media</li>
@@ -127,8 +134,77 @@
       </div>
     </section>
 
+    <section class="cv-section cv-reveal">
+      <h2 class="section-heading">Engagements associatifs</h2>
+
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-date">Depuis novembre 2026</span>
+          <span class="entry-divider">|</span>
+          <a class="entry-title" href="benevolat.html">Motion design et graphisme - Team Divergentes</a>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-date">Depuis novembre 2026</span>
+          <span class="entry-divider">|</span>
+          <a class="entry-title" href="domaines/koda.html">Motion design et graphisme - Koda</a>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-date">Depuis novembre 2026</span>
+          <span class="entry-divider">|</span>
+          <a class="entry-title" href="benevolat.html">Motion design et communication - Association Nationale de la Jeunesse (ANJ)</a>
+        </div>
+        <ul class="entry-bullets">
+          <li>Participation à la stratégie de communication et création de contenus pour les réseaux sociaux.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="cv-section cv-reveal">
+      <h2 class="section-heading">Projets</h2>
+
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-date">Septembre 2026 - aujourd'hui</span>
+          <span class="entry-divider">|</span>
+          <a class="entry-title" href="projets/experimentations-motion-design.html">Expérimentations en motion design</a>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-date">Septembre 2026</span>
+          <span class="entry-divider">|</span>
+          <a class="entry-title" href="projets/bleu-nuit.html">Bleu Nuit - création print</a>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-date">Mars 2026</span>
+          <span class="entry-divider">|</span>
+          <a class="entry-title" href="projets/keyframes.html">KeyFrame - projet vidéo</a>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-date">Janvier 2026</span>
+          <span class="entry-divider">|</span>
+          <a class="entry-title" href="projets/web.html">Web et UI design</a>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="entry-header">
+          <a class="entry-title" href="projets/da-de-jeu-video.html">Direction artistique de jeux vidéo</a>
+        </div>
+      </div>
+    </section>
+
     <!-- SECTION COMPÉTENCES & CONNAISSANCES -->
-    <section class="cv-section">
+    <section class="cv-section cv-reveal">
       <h2 class="section-heading">Compétences</h2>
 
       <div class="skill-category">
@@ -172,10 +248,10 @@
     </section>
 
     <!-- SECTION CENTRES D'INTÉRÊTS -->
-    <section class="cv-section">
+    <section class="cv-section cv-reveal">
       <h2 class="section-heading">Centres d'intérêts</h2>
       <p class="interests-paragraph">
-        J'adore les animations indépendantes, qui m'ont donné envie de commencer l'animation 2D. Elles m'ont ensuite menée vers le motion design, le design et la communication.
+        Peinture, écriture et cinéma.
       </p>
     </section>
 
