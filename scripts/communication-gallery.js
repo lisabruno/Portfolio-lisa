@@ -178,6 +178,8 @@
     project.collections.push({ ...group, category });
   });
 
+  const sections = document.createDocumentFragment();
+
   Array.from(projects.values()).forEach((project, projectIndex) => {
     const section = document.createElement("section");
     const titleId = `communication-project-title-${projectIndex + 1}`;
@@ -233,6 +235,8 @@
     description.textContent = project.description;
     explanation.append(heading, description);
     section.append(mediaGrid, explanation);
-    gallery.append(section);
+    sections.append(section);
   });
+
+  gallery.append(sections);
 })();

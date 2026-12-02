@@ -1875,12 +1875,6 @@
     order: initial;
   }
 
-  /* Projets temporairement masqués des recommandations. */
-  .related-projects li:has(a[href="da-de-lisopya.html"]),
-  .related-projects li:has(a[href="communication-de-lisopya.html"]) {
-    display: none;
-  }
-
   .project-page .project-section-visual {
     width: min(100%, 360px);
   }
