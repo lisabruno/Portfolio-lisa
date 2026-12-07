@@ -8,8 +8,9 @@
   <link rel="stylesheet" href="styles/header.css">
   <link rel="stylesheet" href="styles/index.css">
   <link rel="stylesheet" href="styles/footer.css">
+  <link rel="stylesheet" href="styles/theme.css">
 </head>
-<body>
+<body class="home-page">
   <a class="skip-link" href="#contenu-principal">Aller au contenu principal</a>
 
   <!-- 1. Header en ligne -->
@@ -43,19 +44,45 @@
   </header>
 
   <main id="contenu-principal">
+    <section class="home-hero" aria-labelledby="titre-accueil">
+      <div class="home-hero-meta">
+        <span>Portfolio · Lisa Bruno</span>
+        <span>Image · rythme · mouvement</span>
+      </div>
+      <div class="home-hero-main">
+        <div class="home-hero-title">
+          <p class="home-eyebrow">Création visuelle & direction artistique</p>
+          <h2 id="titre-accueil">Lisa <span>Bruno.</span></h2>
+          <p class="home-hero-intro">Je donne vie aux idées par l’image, le rythme et le mouvement.</p>
+          <a class="home-hero-link" href="domaines/motiondesign.html">Découvrir mon univers <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="home-orbit" aria-hidden="true">
+          <span class="home-orbit-ring"></span>
+          <span class="home-orbit-planet"></span>
+          <span class="home-orbit-moon"></span>
+          <span class="home-orbit-star">✦</span>
+        </div>
+      </div>
+    </section>
+
     <section class="rendus-motion-link" aria-label="Tous les motion designs">
       <a class="rendus-motion-arrow" href="domaines/motiondesign.html">Tous les motion design</a>
     </section>
 
     <section id="domaines" aria-labelledby="titre-domaines">
+      <div class="home-section-heading">
+        <p class="home-eyebrow">Mes terrains de jeu</p>
+        <h2 id="titre-domaines">Des idées <span>en mouvement.</span></h2>
+      </div>
       <div class="domaines-grid">
-        <article><a href="domaines/motiondesign.html"><h3>Motion Design</h3></a></article>
-        <article><a href="domaines/communication.html"><h3>Communication, design et direction artistique</h3></a></article>
+        <article class="expertise-card expertise-card--motion"><a href="domaines/motiondesign.html"><span class="expertise-number">01</span><span class="expertise-art" aria-hidden="true"></span><h3>Motion<br>Design</h3><span class="expertise-arrow" aria-hidden="true">↗</span></a></article>
+        <article class="expertise-card expertise-card--communication"><a href="domaines/communication.html"><span class="expertise-number">02</span><span class="expertise-art" aria-hidden="true"></span><h3>Communication,<br>design & direction artistique</h3><span class="expertise-arrow" aria-hidden="true">↗</span></a></article>
       </div>
     </section>
 
     <section class="benevolat-section" aria-labelledby="titre-benevolat">
-      <h2 id="titre-benevolat">Je suis actuellement bénévole dans plusieurs projets</h2>
+      <p class="home-eyebrow">Collectif & engagement</p>
+      <h2 id="titre-benevolat">Créer, aussi <span>ensemble.</span></h2>
       <ul>
         <li id="benevolat-team-divergente"><strong>Team Divergentes</strong><span>Motion designer et graphiste</span></li>
         <li id="benevolat-koda"><strong>Koda</strong><span>Motion designer et graphiste</span></li>
