@@ -1,285 +1,103 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>CV Lisa Bruno - Motion Design</title>
-  
-  <!-- Polices Google Fonts (Space Grotesk & DM Sans) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
-
+  <meta name="description" content="CV de Lisa Bruno, étudiante en BUT MMI à la recherche d’un stage et d’une alternance en motion design.">
   <link rel="stylesheet" href="styles/style.css">
   <link rel="stylesheet" href="styles/header.css">
-  <link rel="stylesheet" href="styles/footer.css">
+  <link rel="stylesheet" href="styles/sections.css">
   <link rel="stylesheet" href="styles/cv.css">
-  <link rel="stylesheet" href="styles/theme.css">
-  <script src="scripts/cv-scroll-reveal.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#contenu-principal">Aller au contenu principal</a>
 
-  <!-- HEADER DU SITE -->
-  <header class="topbar no-print">
-    <div class="brand">
-      <a href="index.html" class="brand-mark" aria-label="Accueil">
-      </a>
+  <header class="barre barre--tete">
+    <div class="barre-contenu">
+      <a class="marque" href="index.html" aria-label="Lisa Bruno, accueil"><span class="marque-carre" aria-hidden="true">LB</span><span class="marque-nom">Lisa Bruno</span></a>
+      <nav class="barre-menu" aria-label="Navigation principale">
+        <a href="domaines/motiondesign.html">Motion design</a>
+        <a href="domaines/communication.html">Graphisme</a>
+        <a href="domaines/identites-visuelles.html">Identités</a>
+        <a href="benevolat.html">Bénévolat</a>
+      </nav>
+      <div class="barre-actions">
+        <a href="cv.html" aria-current="page">CV</a>
+        <a href="contact.html">Contact</a>
+      </div>
     </div>
-    <nav class="nav-links" aria-label="Navigation principale">
-      <a href="index.html">Accueil</a>
-      <details class="nav-dropdown">
-        <summary>Projets</summary>
-        <div class="dropdown-menu">
-          <a href="domaines/motiondesign.html">Motion design</a>
-          <a href="domaines/communication.html">Communication, design et direction artistique</a>
-        </div>
-      </details>
-      <details class="nav-dropdown">
-        <summary>Bénévolat</summary>
-        <div class="dropdown-menu">
-          <a href="benevolat.html">Team Divergentes</a>
-          <a href="domaines/koda.html">Koda</a>
-          <a href="benevolat.html">ANJ</a>
-          <a href="benevolat.html">Sunrise studio</a>
-        </div>
-      </details>
-      <a href="quisuisje.html">À propos</a>
-      <a href="cv.html" class="site-cv-button active">CV</a>
-      <a class="site-contact-button" href="contact.html">Me contacter</a>
-    </nav>
   </header>
 
-  <!-- Barre d'impression / export PDF -->
-  <div class="no-print print-bar">
-    <a href="assets/cv/CV 2eme année.pdf" class="btn-print" download="CV-Lisa-Bruno.pdf" aria-label="Télécharger le CV de Lisa Bruno au format PDF">
-      Télécharger mon CV en PDF
-    </a>
-  </div>
-
-  <main id="contenu-principal" class="cv-page">
-    
-    <!-- EN-TÊTE DU CV -->
-    <section class="cv-header cv-reveal">
-      <div class="header-content">
-        <div class="photo-wrapper">
-          <img class="profile-photo" src="assets/images/portrait-lisa-bruno.webp" alt="Portrait de Lisa Bruno" decoding="async">
+  <main id="contenu-principal">
+    <section class="ouverture">
+      <div class="cv-entete">
+        <img src="assets/vignettes/portrait-lisa-bruno.webp" width="1200" height="802" alt="Portrait de Lisa Bruno" decoding="async">
+        <div class="texte">
+          <p class="accroche">Je recherche un stage en motion design dès le 12 avril et une alternance</p>
+          <p>Lisa Bruno, étudiante en 2e année de BUT MMI</p>
+          <p>Téléphone : <a href="tel:0631019449">06.31.01.94.49</a><br>Mail : <a href="mailto:bordeaux.lisabruno@gmail.com">bordeaux.lisabruno@gmail.com</a></p>
+          <p><strong>Alternance :</strong> disponible dès septembre, avec un rythme de 70 % en entreprise et 30 % en cours.<br><strong>Stage :</strong> minimum 8 semaines, dès le 12 avril.</p>
+          <div class="boutons"><a class="bouton" href="assets/cv/CV%202eme%20ann%C3%A9e.pdf" download>Télécharger mon CV en PDF</a></div>
         </div>
-        <div class="header-text">
-          <h1 class="main-title">Je recherche un stage en motion design dès le 12 avril et une alternance</h1>
-          <p class="sub-title">Lisa Bruno, étudiante en 2e année de BUT MMI</p>
-          
-          <div class="contact-line">
-            <span class="sep">•</span>
-            <span>Téléphone: <a href="tel:0631019449">06.31.01.94.49</a></span>
-            <span class="sep">•</span>
-            <span>Mail: <a href="mailto:bordeaux.lisabruno@gmail.com">bordeaux.lisabruno@gmail.com</a></span>
-          </div>
+      </div>
+      <h1 class="grand-titre">CV</h1>
+    </section>
 
-          <div class="modalites">
-            <p><strong>Alternance :</strong> disponible dès septembre, avec un rythme de 70 % en entreprise et 30 % en cours.</p>
-            <p><strong>Stage :</strong> minimum 8 semaines, dès le 12 avril.</p>
-          </div>
+    <section class="section section--bleue" aria-label="Parcours et compétences">
+      <div class="section-contenu cv">
+        <div class="cv-colonne">
+          <section class="cv-bloc"><h2>Formation</h2>
+            <div class="cv-entree"><span class="cv-date">2025 - Aujourd’hui</span><p>IUT Bordeaux Montaigne - Bachelor Universitaire de Technologie Métiers du Multimédia et de l’Internet (BUT MMI), parcours Création</p></div>
+            <div class="cv-entree"><span class="cv-date">2025</span><p>Lycée Jean Monnet - Baccalauréat général, spécialités mathématiques et langues, littératures et cultures étrangères en anglais (LLCE anglais)</p></div>
+          </section>
+          <section class="cv-bloc"><h2>Expériences professionnelles</h2>
+            <div class="cv-entree"><span class="cv-date">Juillet 2026</span><p>CDD vendeuse polyvalente - PULL &amp; BEAR Bègles</p><ul><li>Conseil, Service et relation client</li></ul></div>
+            <div class="cv-entree"><span class="cv-date">Juin 2026</span><p><a href="domaines/communication.html">Stage en communication - Print System</a></p><ul><li>Stratégie de communication et Analyse social media</li><li>Création de Direction Artistique (DA)</li><li>Tournage, montage vidéo et motion design</li></ul></div>
+          </section>
+          <section class="cv-bloc"><h2>Engagements associatifs</h2>
+            <div class="cv-entree"><span class="cv-date">Depuis novembre 2026</span><p><a href="benevolat.html">Motion design et graphisme - Team Divergentes</a></p></div>
+            <div class="cv-entree"><span class="cv-date">Depuis novembre 2026</span><p><a href="domaines/koda.html">Motion design et graphisme - Koda</a></p></div>
+            <div class="cv-entree"><span class="cv-date">Depuis novembre 2026</span><p><a href="benevolat.html">Motion design et communication - Association Nationale de la Jeunesse (ANJ)</a></p><ul><li>Participation à la stratégie de communication et création de contenus pour les réseaux sociaux.</li></ul></div>
+          </section>
+          <section class="cv-bloc"><h2>Centres d’intérêt</h2>
+            <p>Peinture, écriture et cinéma.</p>
+          </section>
+        </div>
+        <div class="cv-colonne">
+          <section class="cv-bloc"><h2>Projets</h2>
+            <div class="cv-entree"><span class="cv-date">Septembre 2026 - aujourd’hui</span><p><a href="domaines/motiondesign.html">Expérimentations en motion design</a></p></div>
+            <div class="cv-entree"><span class="cv-date">Septembre 2026</span><p><a href="domaines/communication.html#bleu-nuit">Bleu Nuit - création print</a></p></div>
+            <div class="cv-entree"><span class="cv-date">Mars 2026</span><p><a href="domaines/motiondesign.html#keyframe">KeyFrame - projet vidéo</a></p></div>
+            <div class="cv-entree"><span class="cv-date">Janvier 2026</span><p><a href="projets/web.html">Web et UI design</a></p></div>
+            <div class="cv-entree"><p><a href="domaines/identites-visuelles.html#tiny-thieves">Direction artistique de jeux vidéo</a></p></div>
+          </section>
+          <section class="cv-bloc"><h2>Compétences</h2>
+            <div class="cv-entree"><h3>Motion Design</h3><ul><li>Animation, rigging et marionnettes d’éléments graphiques et textuels en 2D (Adobe Animate et After Effects)</li><li>Création d’éléments graphiques et de lettrages en 2D</li><li>Animation sur différents plans avec une caméra 3D (Adobe After Effects et Blender)</li></ul></div>
+            <div class="cv-entree"><h3>Design</h3><ul><li>Création et suivi de Direction Artistique (DA)</li></ul></div>
+            <div class="cv-entree"><h3>Communication</h3><ul><li>Création d’affiches, de flyers et de supports imprimés (Adobe Illustrator, Photoshop et InDesign)</li><li>Stratégie de communication : planning éditorial, analyse des réseaux sociaux, création de publications et direction artistique</li><li>Site web : maquettage, design (Figma) et développement web (HTML, CSS, JavaScript, PHP, SQL)</li></ul></div>
+            <div class="cv-entree"><h3>Audiovisuel</h3><ul><li>Storyboarding et storytelling</li><li>Prise de vues avec caméras professionnelles 4K</li><li>Photographie avec appareil photo, Retouches photos (Lightroom Classic et Lightroom)</li><li>Montage vidéo, multicaméra et design sonore (Adobe Premiere Pro)</li></ul></div>
+            <div class="cv-entree"><h3>La suite Adobe, Figma, Canva</h3></div>
+          </section>
         </div>
       </div>
     </section>
-
-    <!-- SECTION FORMATION -->
-    <section class="cv-section cv-reveal">
-      <h2 class="section-heading">Formation</h2>
-      
-      <div class="entry">
-        <div class="entry-header">
-          <span class="entry-date">2025 - Aujourd'hui</span>
-          <span class="entry-divider">|</span>
-          <span class="entry-title">IUT Bordeaux Montaigne - Bachelor Universitaire de Technologie Métiers du Multimédia et de l'Internet (BUT MMI), parcours Création</span>
-        </div>
-      </div>
-
-      <div class="entry">
-        <div class="entry-header">
-          <span class="entry-date">2025</span>
-          <span class="entry-divider">|</span>
-          <span class="entry-title">Lycée Jean Monnet - Baccalauréat général, spécialités mathématiques et langues, littératures et cultures étrangères en anglais (LLCE anglais)</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION EXPÉRIENCES PROFESSIONNELLES -->
-    <section class="cv-section cv-reveal">
-      <h2 class="section-heading">Expériences professionnelles</h2>
-
-      <div class="entry">
-        <div class="entry-header">
-          <span class="entry-date">Juillet 2026</span>
-          <span class="entry-divider">|</span>
-          <span class="entry-title">CDD vendeuse polyvalente - PULL & BEAR Bègles</span>
-        </div>
-        <ul class="entry-bullets">
-          <li>Conseil, Service et relation client</li>
-        </ul>
-      </div>
-
-      <div class="entry">
-        <div class="entry-header">
-          <span class="entry-date">Juin 2026</span>
-          <span class="entry-divider">|</span>
-          <a class="entry-title" href="domaines/communication.html">Stage en communication - Print System</a>
-        </div>
-        <ul class="entry-bullets">
-          <li>Stratégie de communication et Analyse social media</li>
-          <li>Création de Direction Artistique (DA)</li>
-          <li>Tournage, montage vidéo et motion design</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="cv-section cv-reveal">
-      <h2 class="section-heading">Engagements associatifs</h2>
-
-      <div class="entry">
-        <div class="entry-header">
-          <span class="entry-date">Depuis novembre 2026</span>
-          <span class="entry-divider">|</span>
-          <a class="entry-title" href="benevolat.html">Motion design et graphisme - Team Divergentes</a>
-        </div>
-      </div>
-
-      <div class="entry">
-        <div class="entry-header">
-          <span class="entry-date">Depuis novembre 2026</span>
-          <span class="entry-divider">|</span>
-          <a class="entry-title" href="domaines/koda.html">Motion design et graphisme - Koda</a>
-        </div>
-      </div>
-
-      <div class="entry">
-        <div class="entry-header">
-          <span class="entry-date">Depuis novembre 2026</span>
-          <span class="entry-divider">|</span>
-          <a class="entry-title" href="benevolat.html">Motion design et communication - Association Nationale de la Jeunesse (ANJ)</a>
-        </div>
-        <ul class="entry-bullets">
-          <li>Participation à la stratégie de communication et création de contenus pour les réseaux sociaux.</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="cv-section cv-reveal">
-      <h2 class="section-heading">Projets</h2>
-
-      <div class="entry">
-        <div class="entry-header">
-          <span class="entry-date">Septembre 2026 - aujourd'hui</span>
-          <span class="entry-divider">|</span>
-          <a class="entry-title" href="domaines/motiondesign.html">Expérimentations en motion design</a>
-        </div>
-      </div>
-      <div class="entry">
-        <div class="entry-header">
-          <span class="entry-date">Septembre 2026</span>
-          <span class="entry-divider">|</span>
-          <a class="entry-title" href="domaines/communication.html">Bleu Nuit - création print</a>
-        </div>
-      </div>
-      <div class="entry">
-        <div class="entry-header">
-          <span class="entry-date">Mars 2026</span>
-          <span class="entry-divider">|</span>
-          <a class="entry-title" href="domaines/motiondesign.html">KeyFrame - projet vidéo</a>
-        </div>
-      </div>
-      <div class="entry">
-        <div class="entry-header">
-          <span class="entry-date">Janvier 2026</span>
-          <span class="entry-divider">|</span>
-          <a class="entry-title" href="projets/web.html">Web et UI design</a>
-        </div>
-      </div>
-      <div class="entry">
-        <div class="entry-header">
-          <a class="entry-title" href="projets/da-de-jeu-video.html">Direction artistique de jeux vidéo</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION COMPÉTENCES & CONNAISSANCES -->
-    <section class="cv-section cv-reveal cv-skills">
-      <h2 class="section-heading">Compétences</h2>
-
-      <div class="skill-category">
-        <h3 class="skill-cat-title">Motion Design :</h3>
-        <ul class="entry-bullets">
-          <li>Animation, rigging et marionnettes d'éléments graphiques et textuels en 2D (Adobe Animate et After Effects)</li>
-          <li>Création d'éléments graphiques et de lettrages en 2D</li>
-          <li>Animation sur différents plans avec une caméra 3D (Adobe After Effects et Blender)</li>
-        </ul>
-      </div>
-
-      <div class="skill-category">
-        <h3 class="skill-cat-title">Design :</h3>
-        <ul class="entry-bullets">
-          <li>Création et suivi de Direction Artistique (DA)</li>
-        </ul>
-      </div>
-
-      <div class="skill-category">
-        <h3 class="skill-cat-title">Communication :</h3>
-        <ul class="entry-bullets">
-          <li>Création d'affiches, de flyers et de supports imprimés (Adobe Illustrator, Photoshop et InDesign)</li>
-          <li>Stratégie de communication : planning éditorial, analyse des réseaux sociaux, création de publications et direction artistique</li>
-          <li>Site web : maquettage, design (Figma) et développement web (HTML, CSS, JavaScript, PHP, SQL)</li>
-        </ul>
-      </div>
-
-      <div class="skill-category">
-        <h3 class="skill-cat-title">Audiovisuel :</h3>
-        <ul class="entry-bullets">
-          <li>Storyboarding et storytelling</li>
-          <li>Prise de vues avec caméras professionnelles 4K</li>
-          <li>Photographie avec appareil photo, Retouches photos (Lightroom Classic et Lightroom)</li>
-          <li>Montage vidéo, multicaméra et design sonore (Adobe Premiere Pro)</li>
-        </ul>
-      </div>
-
-      <div class="tools-line">
-        <strong>La suite Adobe, Figma, Canva</strong>
-      </div>
-    </section>
-
-    <!-- SECTION CENTRES D'INTÉRÊTS -->
-    <section class="cv-section cv-reveal">
-      <h2 class="section-heading">Centres d'intérêts</h2>
-      <p class="interests-paragraph">
-        Peinture, écriture et cinéma.
-      </p>
-    </section>
-
   </main>
 
-  <!-- FOOTER DU SITE -->
-  <footer class="footer no-print">
-    <div class="footer-columns">
-      <div class="footer-col">
-        <h4>Projets</h4>
-        <a href="projets.html">Tous les projets</a>
-        <a href="domaines/motiondesign.html">Motion Design</a>
-        <a href="domaines/communication.html">Communication, design et direction artistique</a>
-        <a href="domaines/audiovisuel.html">Audiovisuel et Montage Vidéo</a>
-      </div>
-      <div class="footer-col">
-        <h4>Pages</h4>
-        <a href="quisuisje.html">À propos</a>
-        <a href="cv.html">CV</a>
-      </div>
-      <div class="footer-col" id="contact">
-        <h4>Contact</h4>
-        <a href="https://www.instagram.com/lisopya.studio/" target="_blank" rel="noopener noreferrer">Instagram : lisopya.studio</a>
+  <footer class="barre barre--pied">
+    <div class="barre-contenu">
+      <a class="marque" href="index.html" aria-label="Lisa Bruno, accueil"><span class="marque-carre" aria-hidden="true">LB</span><span class="marque-nom">Lisa Bruno</span></a>
+      <nav class="barre-menu" aria-label="Contact et réseaux">
+        <a href="https://www.instagram.com/lisopya.studio/" target="_blank" rel="noopener noreferrer" aria-label="Instagram : lisopya.studio">lisopya.studio</a>
         <a href="tel:0631019449">06.31.01.94.49</a>
-        <a href="mailto:bordeaux.lisabruno@gmail.com">bordeaux.lisabruno@gmail.com</a>
+        <a href="mailto:bordeaux.lisabruno@gmail.com" aria-label="E-mail : bordeaux.lisabruno@gmail.com">E-mail</a>
+        <a href="index.html#qui-suis-je">À propos</a>
+      </nav>
+      <div class="barre-actions">
+        <a href="cv.html" aria-current="page">CV</a>
+        <a href="contact.html">Contact</a>
       </div>
     </div>
   </footer>
-
 </body>
 </html>

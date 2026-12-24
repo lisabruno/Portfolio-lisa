@@ -1,0 +1,265 @@
+/* Sections communes à toutes les pages */
+
+/* Ouverture blanche + grand titre qui s'enfonce dans la section bleue */
+.ouverture {
+  position: relative;
+  min-height: 650px;
+  padding: 40px var(--marge) 160px;
+  background: var(--blanc);
+}
+.ouverture-contenu {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  max-width: 1340px;
+  min-height: 450px;
+  margin: 0 auto;
+  text-align: center;
+}
+.ouverture-accroche { max-width: 900px; font-family: var(--police-section); font-size: clamp(23px, 2.4vw, 33px); font-weight: 400; line-height: 1.18; letter-spacing: -.01em; }
+.ouverture-texte { max-width: 760px; font-size: 16px; }
+.ouverture-video { width: min(782px, 100%); aspect-ratio: 16 / 9; background: var(--gris); }
+
+.grand-titre {
+  position: absolute;
+  inset: auto 0 0;
+  height: 91px;
+  color: var(--bleu-clair);
+  font-family: var(--police-titre);
+  font-size: 107px;
+  font-weight: 400;
+  line-height: 121px;
+  text-align: center;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.page-accueil .grand-titre { height: 85px; }
+
+.section { padding: 88px var(--marge) 110px; background: var(--blanc); scroll-margin-top: 10px; }
+.section--bleue { background: var(--bleu-clair); }
+.section--gradient {
+  background: linear-gradient(0deg, #000 0%, #8090ff 17.788%, #ff54f6 33.979%, #ffe53c 51.442%, #ff54f6 74.519%, #000 94.712%);
+}
+.section-contenu { max-width: 1340px; margin: 0 auto; }
+
+.section-titre {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--police-section);
+  font-size: 33px;
+  font-weight: 400;
+  line-height: 1.15;
+  text-align: center;
+}
+.section-titre small { font-family: var(--police-texte); font-size: 16px; line-height: 1.4; }
+.section--gradient .section-titre, .section--gradient .section-intro { color: var(--blanc); }
+.section-intro { max-width: 680px; margin: 14px auto 0; font-size: 13px; text-align: center; opacity: .78; }
+.section-titre + .section-contenu, .section-intro + .section-contenu { margin-top: 56px; }
+
+/* Vidéos */
+.videos { display: flex; flex-wrap: wrap; justify-content: center; gap: 27px 17px; }
+.videos + .videos { margin-top: 67px; }
+.video { width: calc((100% - 34px) / 3); }
+.lecteur { position: relative; display: block; width: 100%; padding: 0; overflow: hidden; border: 0; background: var(--gris); cursor: pointer; }
+.lecteur-message { display: grid; place-items: center; height: 100%; padding: 20px; color: var(--blanc); font: 15px/1.5 var(--police-texte); }
+.lecteur:has(.lecteur-message)::before, .lecteur:has(.lecteur-message)::after { display: none; }
+.lecteur img { width: 100%; height: 100%; object-fit: cover; transition: transform .8s cubic-bezier(.2, .7, .2, 1); }
+.lecteur:hover img { transform: scale(1.03); }
+.lecteur::before { content: ""; position: absolute; inset: 50% auto auto 50%; z-index: 1; width: 56px; height: 56px; border-radius: 50%; background: rgb(255 255 255 / .9); transform: translate(-50%, -50%); transition: background-color .35s; }
+.lecteur::after { content: ""; position: absolute; inset: 50% auto auto 50%; z-index: 2; border-style: solid; border-width: 8px 0 8px 13px; border-color: transparent transparent transparent var(--fond); transform: translate(-38%, -50%); }
+.lecteur:hover::before { background: var(--bleu-clair); }
+.ouverture-video .lecteur, .ouverture-video iframe { width: 100%; height: 100%; }
+.video .lecteur, .video iframe, .video video { width: 100%; height: auto; aspect-ratio: 16 / 9; background: var(--gris); }
+.videos--duo .video { width: calc((100% - 25px) / 2); }
+.videos--duo { gap: 25px; }
+.videos--seule .video { width: min(635px, 100%); }
+.videos--verticales { gap: 27px 51px; }
+.videos--verticales .video { width: 289px; }
+.videos--verticales .lecteur, .videos--verticales iframe { aspect-ratio: 289 / 513; }
+.video figcaption { padding: 12px 4px 0; font-size: 13px; line-height: 1.4; }
+.video figcaption strong { display: block; font-family: var(--police-section); font-size: 16px; font-weight: 400; }
+.section--gradient .video { display: flex; flex-direction: column; }
+.section--gradient figcaption { flex: 1; min-height: 88px; padding: 12px 14px; background: var(--fond); color: var(--blanc); }
+
+/* Galeries d'images : chaque vignette ouvre l'image en grand */
+.vignette {
+  display: block;
+  width: 100%;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  background: var(--blanc);
+  cursor: zoom-in;
+}
+.vignette img { width: 100%; height: 100%; object-fit: contain; transition: transform .6s cubic-bezier(.2, .7, .2, 1); }
+.vignette:hover img { transform: scale(1.03); }
+
+.galerie { display: grid; gap: 14px; }
+.galerie--couvertures { grid-template-columns: repeat(5, 243px); justify-content: space-between; }
+.galerie--couvertures .vignette { aspect-ratio: 243 / 344; }
+.galerie--marque-pages { grid-template-columns: repeat(16, 1fr); gap: 9px; }
+.galerie--marque-pages .vignette { aspect-ratio: 1748 / 6378; }
+.galerie--cartes { grid-template-columns: repeat(6, 1fr); gap: 26px 14px; }
+.galerie--cartes .vignette { aspect-ratio: 213 / 110; }
+.galerie--paysage { grid-template-columns: repeat(4, 1fr); gap: 11px; }
+.galerie--paysage .vignette { aspect-ratio: 328 / 184; }
+.galerie--trois { grid-template-columns: repeat(3, 1fr); gap: 27px 17px; }
+.galerie--trois .vignette { aspect-ratio: 16 / 9; }
+.section:not(.section--bleue) .galerie--paysage .vignette { box-shadow: inset 0 0 0 1px rgb(0 2 18 / .06); }
+
+/* Deux affiches à gauche, texte à droite */
+.affiches { display: grid; grid-template-columns: 343px 343px 1fr; gap: 42px; align-items: center; }
+.affiches .vignette { aspect-ratio: 343 / 485; }
+
+.accroche { font-family: var(--police-section); font-size: 33px; font-weight: 400; line-height: 1.18; letter-spacing: -.01em; }
+.texte { display: grid; gap: 16px; align-content: start; }
+.texte p:not(.accroche) { font-size: 16px; }
+.etiquettes { display: flex; flex-wrap: wrap; gap: 8px; }
+.etiquettes { justify-content: center; column-gap: 26px; }
+.etiquettes li { font-family: var(--police-section); font-size: 12px; letter-spacing: .04em; line-height: 1.2; }
+
+/* Panneau blanc à pastilles bleues */
+.panneau { padding: 24px 26px 34px; border-radius: var(--rayon); background: var(--blanc); }
+.panneau h2 { min-height: 64px; font-family: var(--police-section); font-size: 26px; font-weight: 400; text-align: center; }
+.panneau p { margin-top: 28px; text-align: center; }
+.pastilles { display: grid; gap: 22px; }
+.pastilles a {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 72px;
+  padding: 8px 18px;
+  border-radius: var(--rayon);
+  background: var(--bleu-clair);
+  font-size: 12px;
+  line-height: 1.25;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color .35s, color .35s;
+}
+.pastilles strong { font-family: var(--police-section); font-size: 17px; font-weight: 400; }
+.pastilles a:hover { background: var(--fond); color: var(--blanc); }
+
+/* Cartes */
+.cartes { display: flex; flex-wrap: wrap; justify-content: center; gap: 17px; }
+.carte {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: calc((100% - 34px) / 3);
+  padding: 38px;
+  border-radius: var(--rayon);
+  background: var(--brume);
+  text-decoration: none;
+  transition: background-color .35s, color .35s;
+}
+.section--bleue .carte { background: var(--blanc); }
+a.carte:hover, .section--bleue a.carte:hover { background: var(--fond); color: var(--blanc); }
+.carte h3 { font-family: var(--police-section); font-size: 22px; font-weight: 400; line-height: 1.15; }
+.carte p, .carte li { font-size: 14px; }
+.carte ol, .carte ul { display: grid; gap: 8px; }
+.carte-appel { margin-top: auto; font-family: var(--police-section); }
+
+/* Accueil */
+.accueil-ouverture { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 50px; max-width: 1340px; min-height: 450px; margin: 0 auto; }
+.accueil-ouverture .texte { justify-items: start; }
+.accueil-ouverture h2 { font-family: var(--police-section); font-size: 18px; font-weight: 400; }
+.accueil-ouverture .accroche { font-size: clamp(27px, 2.9vw, 41px); }
+.accueil-ouverture img { width: 100%; height: auto; border-radius: var(--rayon); }
+.presentation { display: grid; align-items: start; grid-template-columns: 427px 1fr; gap: 72px; }
+.presentation .texte { padding-top: 5px; }
+.services-titre { margin-bottom: 44px; }
+.services li { border-top: 1px solid var(--filet); }
+.services li:last-child { border-bottom: 1px solid var(--filet); }
+.services a { display: grid; grid-template-columns: 5fr 6fr 40px; align-items: center; gap: 30px; padding: 32px 0; text-decoration: none; transition: padding .5s cubic-bezier(.2, .7, .2, 1), background-color .5s; }
+.services a:hover { padding-right: 24px; padding-left: 24px; background: var(--brume); }
+.services h3 { font-family: var(--police-section); font-size: 23px; font-weight: 400; line-height: 1.2; }
+.services p { font-size: 14px; }
+.services-fleche { font-size: 20px; text-align: right; }
+.services-titre h2 { min-height: 62px; font-family: var(--police-section); font-size: 33px; font-weight: 400; }
+
+/* Tiny Thieves : composition décalée du Figma */
+.tiny { display: grid; grid-template-columns: 1022px 1fr; gap: 26px 28px; }
+.tiny-charte { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; }
+.tiny-charte .vignette { aspect-ratio: 334 / 188; }
+.tiny-charte .vignette:nth-child(-n + 6) { grid-column: span 2; }
+.tiny-suite { display: grid; grid-column: 1 / -1; grid-template-columns: 328px repeat(3, 1fr); gap: 10px; }
+.tiny-suite .vignette { aspect-ratio: 328 / 184; }
+.tiny-notes { grid-row: 1 / span 3; display: grid; gap: 18px; align-content: start; padding-right: 14px; }
+.tiny-lien { grid-column: 2 / span 2; place-self: center; }
+.tiny-suite > .vignette:last-child { grid-column: 4; }
+
+/* Contact */
+.coordonnees { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.coordonnees a { min-height: 150px; padding: 24px; background: var(--blanc); font-size: 15px; overflow-wrap: anywhere; }
+.coordonnees strong { font-family: var(--police-section); font-size: 22px; font-weight: 400; }
+
+/* Image agrandie */
+.visionneuse { width: 100vw; max-width: none; height: 100dvh; max-height: none; margin: 0; padding: 0; border: 0; background: rgb(0 2 18 / .94); color: var(--blanc); }
+.visionneuse img { position: absolute; inset: 70px 80px 76px; max-width: calc(100% - 160px); max-height: calc(100% - 146px); margin: auto; background: var(--blanc); }
+.visionneuse p { position: absolute; inset: auto 20px 24px; text-align: center; }
+.visionneuse button { position: absolute; display: grid; place-items: center; width: 48px; height: 48px; padding: 0; border: 0; border-radius: 50%; background: var(--bleu-clair); color: var(--noir); font: 22px/1 var(--police-section); cursor: pointer; }
+.visionneuse button:hover { background: var(--blanc); }
+.visionneuse-fermer { top: 14px; right: 16px; }
+.visionneuse-avant { top: calc(50% - 24px); left: 16px; }
+.visionneuse-apres { top: calc(50% - 24px); right: 16px; }
+
+@media (max-width: 1400px) {
+  .grand-titre, .page-accueil .grand-titre { height: 6.4vw; font-size: 7.6vw; line-height: 8.65vw; }
+  .ouverture { padding-bottom: calc(9vw + 34px); }
+  .galerie--couvertures { grid-template-columns: repeat(5, 1fr); gap: 20px; }
+  .affiches { grid-template-columns: 1fr 1fr 1fr; gap: 30px; }
+  .tiny { grid-template-columns: 3fr 1fr; }
+  .tiny-suite { grid-template-columns: repeat(4, 1fr); }
+}
+
+@media (max-width: 900px) {
+  .grand-titre, .page-accueil .grand-titre { height: 7.6vw; font-size: 9vw; line-height: 10.25vw; }
+  .section { padding-top: 60px; padding-bottom: 72px; }
+  .section-titre + .section-contenu, .section-intro + .section-contenu { margin-top: 36px; }
+  .ouverture { min-height: 0; padding-top: 30px; }
+  .ouverture-contenu { min-height: 260px; }
+  .section-titre { font-size: 26px; }
+  .section-titre small { font-size: 14px; }
+  .accueil-ouverture, .presentation, .tiny { grid-template-columns: 1fr; }
+  .accueil-ouverture { gap: 26px; min-height: 0; }
+  .presentation { gap: 44px; }
+  .pastilles { gap: 16px; }
+  .video, .carte { width: calc((100% - 17px) / 2); }
+  .affiches { grid-template-columns: 1fr 1fr; gap: 18px; }
+  .affiches .texte { grid-column: 1 / -1; }
+  .galerie--couvertures, .galerie--cartes { grid-template-columns: repeat(3, 1fr); }
+  .galerie--marque-pages { grid-template-columns: repeat(8, 1fr); }
+  .galerie--paysage, .galerie--trois, .tiny-suite { grid-template-columns: 1fr 1fr; }
+  .tiny-notes { grid-row: auto; grid-column: 1 / -1; padding: 0; }
+  .tiny-lien { grid-column: 1 / -1; order: 1; }
+  .tiny-suite > .vignette:last-child { grid-column: auto; }
+}
+
+@media (max-width: 620px) {
+  .video, .videos--duo .video, .carte { width: 100%; }
+  .videos--verticales .video { width: min(289px, 100%); }
+  .panneau { padding: 12px 16px 26px; }
+  .services a { grid-template-columns: 1fr 24px; gap: 8px 16px; padding: 24px 0; }
+  .services p { grid-column: 1; }
+  .services-fleche { grid-row: 1; grid-column: 2; }
+  .carte { padding: 28px; }
+  .galerie--couvertures, .galerie--cartes, .coordonnees { grid-template-columns: 1fr 1fr; }
+  .coordonnees { grid-template-columns: 1fr; }
+  .galerie--marque-pages { grid-template-columns: repeat(4, 1fr); }
+  .tiny-charte { grid-template-columns: repeat(2, 1fr); }
+  .tiny-charte .vignette:nth-child(-n + 6) { grid-column: auto; }
+  .texte p:not(.accroche), .ouverture-texte { font-size: 15px; }
+  .accroche { font-size: 26px; }
+  .visionneuse img { inset: 74px 12px 130px; max-width: calc(100% - 24px); max-height: calc(100% - 204px); }
+  .visionneuse-avant, .visionneuse-apres { top: auto; bottom: 66px; }
+}
+
+.koda .vignette { aspect-ratio: 16 / 9; }
+.carte--moitie { width: calc((100% - 17px) / 2); }
+@media (max-width: 620px) { .carte--moitie { width: 100%; } }

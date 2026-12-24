@@ -1,131 +1,104 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Portfolio - Lisa Bruno</title>
+  <meta name="description" content="Portfolio de Lisa Bruno, étudiante en BUT MMI : motion design, graphisme, identités visuelles, web et audiovisuel.">
   <link rel="stylesheet" href="styles/style.css">
   <link rel="stylesheet" href="styles/header.css">
-  <link rel="stylesheet" href="styles/index.css">
-  <link rel="stylesheet" href="styles/footer.css">
-  <link rel="stylesheet" href="styles/theme.css">
+  <link rel="stylesheet" href="styles/sections.css">
 </head>
-<body class="home-page">
+<body class="page-accueil">
   <a class="skip-link" href="#contenu-principal">Aller au contenu principal</a>
 
-  <!-- 1. Header en ligne -->
-  <header>
-    <div class="header-container">
-      <div class="header-brand"><h1>Lisa Bruno</h1></div>
-      
-      <nav aria-label="Navigation principale">
-        <a href="index.html" aria-current="page">Accueil</a>
-        <details class="nav-dropdown">
-          <summary>Projets</summary>
-          <div class="dropdown-menu">
-            <a href="domaines/motiondesign.html">Motion design</a>
-            <a href="domaines/communication.html">Communication, design et direction artistique</a>
-          </div>
-        </details>
-        <details class="nav-dropdown">
-          <summary>Bénévolat</summary>
-          <div class="dropdown-menu">
-            <a href="benevolat.html">Team Divergentes</a>
-            <a href="domaines/koda.html">Koda</a>
-            <a href="benevolat.html">ANJ</a>
-            <a href="benevolat.html">Sunrise studio</a>
-          </div>
-        </details>
-        <a href="quisuisje.html">À propos</a>
-        <a href="cv.html" class="site-cv-button">CV</a>
-        <a class="site-contact-button" href="contact.html">Me contacter</a>
+  <header class="barre barre--tete">
+    <div class="barre-contenu">
+      <a class="marque" href="index.html" aria-label="Lisa Bruno, accueil"><span class="marque-carre" aria-hidden="true">LB</span><span class="marque-nom">Lisa Bruno</span></a>
+      <nav class="barre-menu" aria-label="Navigation principale">
+        <a href="domaines/motiondesign.html">Motion design</a>
+        <a href="domaines/communication.html">Graphisme</a>
+        <a href="domaines/identites-visuelles.html">Identités</a>
+        <a href="benevolat.html">Bénévolat</a>
       </nav>
+      <div class="barre-actions">
+        <a href="cv.html">CV</a>
+        <a href="contact.html">Contact</a>
+      </div>
     </div>
   </header>
 
   <main id="contenu-principal">
-    <section class="home-hero" aria-labelledby="titre-accueil">
-      <div class="home-hero-meta">
-        <span>Portfolio · Lisa Bruno</span>
-        <span>Image · rythme · mouvement</span>
-      </div>
-      <div class="home-hero-main">
-        <div class="home-hero-title">
-          <p class="home-eyebrow">Création visuelle & direction artistique</p>
-          <h2 id="titre-accueil">Lisa <span>Bruno.</span></h2>
-          <p class="home-hero-intro">Je donne vie aux idées par l’image, le rythme et le mouvement.</p>
-          <a class="home-hero-link" href="domaines/motiondesign.html">Découvrir mon univers <span aria-hidden="true">↗</span></a>
+    <section class="ouverture">
+      <div class="accueil-ouverture">
+        <div class="texte">
+          <h2>Création visuelle &amp; direction artistique</h2>
+          <p class="accroche">Je donne vie aux idées par l’image, le rythme et le mouvement.</p>
+          <a class="bouton" href="domaines/motiondesign.html">Découvrir mon univers</a>
         </div>
-        <div class="home-orbit" aria-hidden="true">
-          <span class="home-orbit-ring"></span>
-          <span class="home-orbit-planet"></span>
-          <span class="home-orbit-moon"></span>
-          <span class="home-orbit-star">✦</span>
+        <img src="assets/vignettes/portrait-lisa-bruno.webp" width="1200" height="802" alt="Portrait de Lisa Bruno" decoding="async">
+      </div>
+      <h1 class="grand-titre">Lisa Bruno</h1>
+    </section>
+
+    <section class="section section--bleue">
+      <div class="section-contenu presentation">
+        <div class="panneau">
+          <h2>Bénévole chez :</h2>
+          <ul class="pastilles">
+            <li><a href="benevolat.html"><strong>Team Divergentes</strong>Motion designer et graphiste</a></li>
+            <li><a href="domaines/koda.html"><strong>Koda</strong>Motion designer et graphiste</a></li>
+            <li><a href="benevolat.html"><strong>ANJ</strong>Motion designer et communicante</a></li>
+            <li><a href="benevolat.html"><strong>Sunrise studio</strong>Graphiste jeu vidéo, motion designer et communicante</a></li>
+          </ul>
+          <p>Collectif &amp; engagement : créer, aussi ensemble.</p>
+        </div>
+        <div id="qui-suis-je" class="texte">
+          <h2 class="accroche">Qui suis-je ?</h2>
+          <p>Je suis Lisa Bruno, étudiante en BUT MMI et créatrice visuelle. Je travaille sur le motion design, la direction artistique, la communication visuelle et le montage vidéo.</p>
+          <p>Je crée des identités visuelles, des animations et des vidéos pour des projets qui veulent être beaux, clairs et mémorables.</p>
+          <p>J’ai commencé par dessiner et animer très jeune, puis j’ai développé un travail plus sérieux autour du design, de la vidéo et de la création numérique.</p>
+          <p>Aujourd’hui, je maîtrise les outils Adobe, Moho et Krita, et je crée des projets qui allient esthétique, clarté et storytelling.</p>
+          <div class="boutons">
+            <a class="bouton" href="#services">Voir mes projets</a>
+            <a class="bouton bouton--discret" href="cv.html">Voir mon CV</a>
+            <a class="bouton bouton--discret" href="contact.html">Me contacter</a>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="rendus-motion-link" aria-label="Tous les motion designs">
-      <a class="rendus-motion-arrow" href="domaines/motiondesign.html">Tous les motion design</a>
-    </section>
-
-    <section id="domaines" aria-labelledby="titre-domaines">
-      <div class="home-section-heading">
-        <p class="home-eyebrow">Mes terrains de jeu</p>
-        <h2 id="titre-domaines">Des idées <span>en mouvement.</span></h2>
+    <section id="services" class="section" aria-labelledby="titre-services">
+      <div class="section-contenu">
+        <div class="services-titre">
+          <h2 id="titre-services">Mes services</h2>
+          <p>Mes terrains de jeu : des idées en mouvement.</p>
+        </div>
+        <ul class="services">
+          <li><a href="domaines/motiondesign.html"><h3>Motion design</h3><p>Logos animés, style gradient, habillage d’émission TV, rigging et animation 2D.</p><span class="services-fleche" aria-hidden="true">→</span></a></li>
+          <li><a href="domaines/communication.html"><h3>Graphisme</h3><p>Affiches, couvertures, marque-pages, cartes postales et calendriers.</p><span class="services-fleche" aria-hidden="true">→</span></a></li>
+          <li><a href="domaines/identites-visuelles.html"><h3>Identités visuelles et jeux vidéo</h3><p>Univers, interfaces et vidéos de projets de jeux vidéo, dont Tiny Thieves et Unknown Memories.</p><span class="services-fleche" aria-hidden="true">→</span></a></li>
+          <li><a href="projets/web.html"><h3>Web &amp; UI/UX</h3><p>Sites Bordeaux Gastronomie et MADD, ainsi que le prototype interactif CAR33.</p><span class="services-fleche" aria-hidden="true">→</span></a></li>
+          <li><a href="domaines/audiovisuel.html"><h3>Audiovisuel et montage vidéo</h3><p>Photographies, vidéos pour Print System et émission KeyFrame.</p><span class="services-fleche" aria-hidden="true">→</span></a></li>
+        </ul>
       </div>
-      <div class="domaines-grid">
-        <article class="expertise-card expertise-card--motion"><a href="domaines/motiondesign.html"><span class="expertise-number">01</span><span class="expertise-art" aria-hidden="true"></span><h3>Motion<br>Design</h3><span class="expertise-arrow" aria-hidden="true">↗</span></a></article>
-        <article class="expertise-card expertise-card--communication"><a href="domaines/communication.html"><span class="expertise-number">02</span><span class="expertise-art" aria-hidden="true"></span><h3>Communication,<br>design & direction artistique</h3><span class="expertise-arrow" aria-hidden="true">↗</span></a></article>
-      </div>
-    </section>
-
-    <section class="benevolat-section" aria-labelledby="titre-benevolat">
-      <p class="home-eyebrow">Collectif & engagement</p>
-      <h2 id="titre-benevolat">Créer, aussi <span>ensemble.</span></h2>
-      <ul>
-        <li id="benevolat-team-divergente"><strong>Team Divergentes</strong><span>Motion designer et graphiste</span></li>
-        <li id="benevolat-koda"><strong>Koda</strong><span>Motion designer et graphiste</span></li>
-        <li id="benevolat-anj"><strong>ANJ</strong><span>Motion designer et communicante</span></li>
-        <li id="benevolat-sunrise"><strong>Sunrise studio</strong><span>Graphiste jeu vidéo, motion designer et communicante</span></li>
-      </ul>
-    </section>
-
-    <section id="a-propos" aria-labelledby="titre-a-propos">
-      <div class="a-propos-content">
-        <h2 id="titre-a-propos">À propos de moi</h2>
-        <p>Je suis Lisa Bruno, étudiante en MMI et créatrice visuelle. Je crée des identités visuelles, des animations et des vidéos pour des projets qui veulent être beaux, clairs et mémorables.</p>
-      </div>
-      <figure class="a-propos-photo">
-        <img src="assets/images/portrait-lisa-bruno.webp" alt="Lisa Bruno" loading="lazy" decoding="async">
-      </figure>
     </section>
   </main>
 
-  <!-- 5. Footer en 3 colonnes -->
-  <footer id="contact">
-    <div class="footer-columns">
-      <div class="footer-col">
-        <h4>Projets</h4>
-        <a href="domaines/motiondesign.html">Motion Design</a>
-        <a href="domaines/communication.html">Communication, design et direction artistique</a>
-        <a href="domaines/koda.html">Koda</a>
-      </div>
-
-      <div class="footer-col">
-        <h4>Pages</h4>
-        <a href="quisuisje.html">À propos</a>
-        <a href="cv.html">CV</a>
-      </div>
-
-      <div class="footer-col">
-        <h4>Contact</h4>
-        <a href="https://www.instagram.com/lisopya.studio/" target="_blank" rel="noopener noreferrer">Instagram : lisopya.studio</a>
+  <footer class="barre barre--pied">
+    <div class="barre-contenu">
+      <a class="marque" href="index.html" aria-label="Lisa Bruno, accueil"><span class="marque-carre" aria-hidden="true">LB</span><span class="marque-nom">Lisa Bruno</span></a>
+      <nav class="barre-menu" aria-label="Contact et réseaux">
+        <a href="https://www.instagram.com/lisopya.studio/" target="_blank" rel="noopener noreferrer" aria-label="Instagram : lisopya.studio">lisopya.studio</a>
         <a href="tel:0631019449">06.31.01.94.49</a>
-        <a href="mailto:bordeaux.lisabruno@gmail.com">bordeaux.lisabruno@gmail.com</a>
+        <a href="mailto:bordeaux.lisabruno@gmail.com" aria-label="E-mail : bordeaux.lisabruno@gmail.com">E-mail</a>
+        <a href="index.html#qui-suis-je">À propos</a>
+      </nav>
+      <div class="barre-actions">
+        <a href="cv.html">CV</a>
+        <a href="contact.html">Contact</a>
       </div>
     </div>
   </footer>
-
 </body>
 </html>

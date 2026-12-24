@@ -3,56 +3,133 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Communication, design et direction artistique - Lisa Bruno</title>
+  <title>Graphisme - Portfolio Lisa Bruno</title>
+  <meta name="description" content="Affiches, couvertures, marque-pages, cartes postales et calendriers créés par Lisa Bruno.">
   <link rel="stylesheet" href="../styles/style.css">
   <link rel="stylesheet" href="../styles/header.css">
-  <link rel="stylesheet" href="../styles/footer.css">
-  <link rel="stylesheet" href="../styles/domaines.css">
-  <link rel="stylesheet" href="../styles/theme.css">
-  <script src="../scripts/communication-gallery.js" defer></script>
+  <link rel="stylesheet" href="../styles/sections.css">
+  <script src="../scripts/visionneuse.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#contenu-principal">Aller au contenu principal</a>
-  <header class="topbar">
-    <div class="brand"><a href="../index.html" class="brand-mark" aria-label="Accueil - Lisa Bruno"></a></div>
-    <nav class="nav-links" aria-label="Navigation principale">
-      <a href="../index.html">Accueil</a>
-      <details class="nav-dropdown">
-        <summary>Projets</summary>
-        <div class="dropdown-menu">
-          <a href="../domaines/motiondesign.html">Motion design</a>
-          <a href="../domaines/communication.html" aria-current="page">Communication, design et direction artistique</a>
-        </div>
-      </details>
-      <details class="nav-dropdown">
-        <summary>Bénévolat</summary>
-        <div class="dropdown-menu">
-          <a href="../benevolat.html">Team Divergentes</a>
-          <a href="../domaines/koda.html">Koda</a>
-          <a href="../benevolat.html">ANJ</a>
-          <a href="../benevolat.html">Sunrise studio</a>
-        </div>
-      </details>
-      <a href="../quisuisje.html">À propos</a>
-      <a href="../cv.html" class="site-cv-button">CV</a>
-      <a class="site-contact-button" href="../contact.html">Me contacter</a>
-    </nav>
+
+  <header class="barre barre--tete">
+    <div class="barre-contenu">
+      <a class="marque" href="../index.html" aria-label="Lisa Bruno, accueil"><span class="marque-carre" aria-hidden="true">LB</span><span class="marque-nom">Lisa Bruno</span></a>
+      <nav class="barre-menu" aria-label="Navigation principale">
+        <a href="../domaines/motiondesign.html">Motion design</a>
+        <a href="../domaines/communication.html" aria-current="page">Graphisme</a>
+        <a href="../domaines/identites-visuelles.html">Identités</a>
+        <a href="../benevolat.html">Bénévolat</a>
+      </nav>
+      <div class="barre-actions">
+        <a href="../cv.html">CV</a>
+        <a href="../contact.html">Contact</a>
+      </div>
+    </div>
   </header>
 
-  <main id="contenu-principal" class="scroll-domain">
-    <header class="scroll-domain-header">
-      <span class="article-tag">Domaine</span>
-      <h1>Communication, design et direction artistique</h1>
-    </header>
+  <main id="contenu-principal">
+    <section class="ouverture">
+      <div class="ouverture-contenu">
+        <p class="ouverture-accroche">Communication, design et direction artistique</p>
+        <p class="ouverture-texte">Mes créations imprimées et mes recherches d’identité visuelle.</p>
+      </div>
+      <h1 class="grand-titre">Graphisme</h1>
+    </section>
 
-    <div class="motion-video-galleries communication-galleries" data-communication-gallery></div>
+    <section id="bleu-nuit" class="section section--bleue" aria-labelledby="titre-bleu-nuit">
+      <h2 id="titre-bleu-nuit" class="section-titre">Bleu Nuit <small>Festival Bordelais Cinématographique</small></h2>
+      <div class="section-contenu">
+        <div class="affiches">
+          <button type="button" class="vignette" data-grand="../assets/projects/Communication,%20design%20et%20direction%20artistique/PRINT%20-%20BLEU%20NUIT/affiche.webp"><img src="../assets/vignettes/bleu-nuit/affiche.webp" width="720" height="1018" alt="Bleu Nuit — affiche" loading="lazy" decoding="async"></button>
+          <button type="button" class="vignette" data-grand="../assets/projects/Communication,%20design%20et%20direction%20artistique/PRINT%20-%20BLEU%20NUIT/flyer.webp"><img src="../assets/vignettes/bleu-nuit/flyer.webp" width="720" height="1021" alt="Bleu Nuit — flyer" loading="lazy" decoding="async"></button>
+          <div class="texte"><h3 class="accroche">Affiche et flyer</h3><p>Affiche et supports imprimés imaginés pour un festival de cinéma.</p></div>
+        </div>
+      </div>
+    </section>
+    <section id="couvertures" class="section" aria-labelledby="titre-couvertures">
+      <h2 id="titre-couvertures" class="section-titre">1ère de Couverture <small>Imprimerie Print System</small></h2>
+      <p class="section-intro">Recherches de couvertures pour les supports éditoriaux.</p>
+      <div class="section-contenu">
+        <div class="galerie galerie--couvertures">
+          <button type="button" class="vignette" data-grand="../assets/projects/Communication,%20design%20et%20direction%20artistique/PRINT%20DESIGN/illustration/couverture/Capture%20d&#x27;%C3%A9cran%202026-06-05%20150926.png"><img src="../assets/vignettes/couvertures/capture-d-ecran-2026-06-05-150926.webp" width="535" height="756" alt="Print System — couverture 1" loading="lazy" decoding="async"></button>
+          <button type="button" class="vignette" data-grand="../assets/projects/Communication,%20design%20et%20direction%20artistique/PRINT%20DESIGN/illustration/couverture/Capture%20d&#x27;%C3%A9cran%202026-06-08%20085718.png"><img src="../assets/vignettes/couvertures/capture-d-ecran-2026-06-08-085718.webp" width="532" height="754" alt="Print System — couverture 2" loading="lazy" decoding="async"></button>
+          <button type="button" class="vignette" data-grand="../assets/projects/Communication,%20design%20et%20direction%20artistique/PRINT%20DESIGN/illustration/couverture/Capture%20d&#x27;%C3%A9cran%202026-06-08%20105550.png"><img src="../assets/vignettes/couvertures/capture-d-ecran-2026-06-08-105550.webp" width="532" height="754" alt="Print System — couverture 3" loading="lazy" decoding="async"></button>
+          <button type="button" class="vignette" data-grand="../assets/projects/Communication,%20design%20et%20direction%20artistique/PRINT%20DESIGN/illustration/couverture/Capture%20d&#x27;%C3%A9cran%202026-06-08%20114934.png"><img src="../assets/vignettes/couvertures/capture-d-ecran-2026-06-08-114934.webp" width="564" height="807" alt="Print System — couverture 4" loading="lazy" decoding="async"></button>
+          <button type="button" class="vignette" data-grand="../assets/projects/Communication,%20design%20et%20direction%20artistique/PRINT%20DESIGN/illustration/couverture/Capture%20d&#x27;%C3%A9cran%202026-06-11%20102805.png"><img src="../assets/vignettes/couvertures/capture-d-ecran-2026-06-11-102805.webp" width="573" height="808" alt="Print System — couverture 5" loading="lazy" decoding="async"></button>
+        </div>
+      </div>
+    </section>
+    <section id="marque-pages" class="section section--bleue" aria-labelledby="titre-marque-pages">
+      <h2 id="titre-marque-pages" class="section-titre">Marque-page <small>Imprimerie Print System</small></h2>
+      <p class="section-intro">Série de marque-pages illustrés et déclinés dans un même univers.</p>
+      <div class="section-contenu">
+        <div class="galerie galerie--marque-pages">
+          <button type="button" class="vignette" data-grand="../assets/projects/Communication,%20design%20et%20direction%20artistique/PRINT%20DESIGN/illustration/marque-page/Les%20cadeaux-01.jpg"><img src="../assets/vignettes/marque-pages/les-cadeaux-01.webp" width="260" height="949" alt="Print System — marque-page 1" loading="lazy" decoding="async"></button>
+          <button type="button" class="vignette" data-grand="../assets/projects/Communication,%20design%20et%20direction%20artistique/PRINT%20DESIGN/illustration/marque-page/Les%20cadeaux-02.jpg"><img src="../assets/vignettes/marque-pages/les-cadeaux-02.webp" width="260" height="949" alt="Print System — marque-page 2" loading="lazy" decoding="async"></button>
+          <button type="button" class="vignette" data-grand="../assets/projects/Communication,%20design%20et%20direction%20artistique/PRINT%20DESIGN/illustration/marque-page/Les%20cadeaux-03.jpg"><img src="../assets/vignettes/marque-pages/les-cadeaux-03.webp" width="260" height="949" alt="Print System — marque-page 3" loading="lazy" decoding="async"></button>
+          <button type="button" class="vignette" data-grand="../assets/projects/Communication,%20design%20et%20direction%20artistique/PRINT%20DESIGN/illustration/marque-page/Les%20cadeaux-04.jpg"><img src="../assets/vignettes/marque-pages/les-cadeaux-04.webp" width="260" height="949" alt="Print System — marque-page 4" loading="lazy" decoding="async"></button>
+          <button type="button" class="vignette" data-grand="../assets/projects/Communication,%20design%20et%20direction%20artistique/PRINT%20DESIGN/illustration/marque-page/Les%20cadeaux-05.jpg"><img src="../assets/vignettes/marque-pages/les-cadeaux-05.webp" width="260" height="949" alt="Print System — marque-page 5" loading="lazy" decoding="async"></button>
+          <button type="button" class="vignette" data-grand="../assets/projects/Communication,%20design%20et%20direction%20artistique/PRINT%20DESIGN/illustration/marque-page/Les%20cadeaux-06.jpg"><img src="../assets/vignettes/marque-pages/les-cadeaux-06.webp" width="260" height="949" alt="Print System — marque-page 6" loading="lazy" decoding="async"></button>
+          <button type="button" class="vignette" data-grand="../assets/projects/Communication,%20design%20et%20direction%20artistique/PRINT%20DESIGN/illustration/marque-page/Les%20cadeaux-07.jpg"><img src="../assets/vignettes/marque-pages/les-cadeaux-07.webp" width="260" height="949" alt="Print System — marque-page 7" loading="lazy" decoding="async"></button>
+          <button type="button" class="vignette" data-grand="../assets/projects/Communication,%20design%20et%20direction%20artistique/PRINT%20DESIGN/illustration/marque-page/Les%20cadeaux-08.jpg"><img src="../assets/vignettes/marque-pages/les-cadeaux-08.webp" width="260" height="949" alt="Print System — marque-page 8" loading="lazy" decoding="async"></button>
+          <button type="button" class="vignette" data-grand="../assets/projects/Communication,%20design%20et%20direction%20artistique/PRINT%20DESIGN/illustration/marque-page/Les%20cadeaux-09.jpg"><img src="../assets/vignettes/marque-pages/les-cadeaux-09.webp" width="260" height="949" alt="Print System — marque-page 9" loading="lazy" decoding="async"></button>
+          <button type="button" class="vignette" data-grand="../assets/projects/Communication,%20design%20et%20direction%20artistique/PRINT%20DESIGN/illustration/marque-page/Les%20cadeaux-10.jpg"><img src="../assets/vignettes/marque-pages/les-cadeaux-10.webp" width="260" height="949" alt="Print System — marque-page 10" loading="lazy" decoding="async"></button>
+          <button type="button" class="vignette" data-grand="../assets/projects/Communication,%20design%20et%20direction%20artistique/PRINT%20DESIGN/illustration/marque-page/Les%20cadeaux-11.jpg"><img src="../assets/vignettes/marque-pages/les-cadeaux-11.webp" width="260" height="949" alt="Print System — marque-page 11" loading="lazy" decoding="async"></button>
+          <button type="button" class="vignette" data-grand="../assets/projects/Communication,%20design%20et%20direction%20artistique/PRINT%20DESIGN/illustration/marque-page/Les%20cadeaux-13.jpg"><img src="../assets/vignettes/marque-pages/les-cadeaux-13.webp" width="260" height="949" alt="Print System — marque-page 12" loading="lazy" decoding="async"></button>
+          <button type="button" class="vignette" data-grand="../assets/projects/Communication,%20design%20et%20direction%20artistique/PRINT%20DESIGN/illustration/marque-page/Les%20cadeaux-14.jpg"><img src="../assets/vignettes/marque-pages/les-cadeaux-14.webp" width="260" height="949" alt="Print System — marque-page 13" loading="lazy" decoding="async"></button>
+          <button type="button" class="vignette" data-grand="../assets/projects/Communication,%20design%20et%20direction%20artistique/PRINT%20DESIGN/illustration/marque-page/Les%20cadeaux-15.jpg"><img src="../assets/vignettes/marque-pages/les-cadeaux-15.webp" width="260" height="949" alt="Print System — marque-page 14" loading="lazy" decoding="async"></button>
+          <button type="button" class="vignette" data-grand="../assets/projects/Communication,%20design%20et%20direction%20artistique/PRINT%20DESIGN/illustration/marque-page/Les%20cadeaux-16.jpg"><img src="../assets/vignettes/marque-pages/les-cadeaux-16.webp" width="260" height="949" alt="Print System — marque-page 15" loading="lazy" decoding="async"></button>
+          <button type="button" class="vignette" data-grand="../assets/projects/Communication,%20design%20et%20direction%20artistique/PRINT%20DESIGN/illustration/marque-page/Les%20cadeaux-17.jpg"><img src="../assets/vignettes/marque-pages/les-cadeaux-17.webp" width="260" height="949" alt="Print System — marque-page 16" loading="lazy" decoding="async"></button>
+        </div>
+      </div>
+    </section>
+    <section id="cartes-postales" class="section" aria-labelledby="titre-cartes-postales">
+      <h2 id="titre-cartes-postales" class="section-titre">Cartes postales <small>Imprimerie Print System</small></h2>
+      <p class="section-intro">Propositions de cartes postales conçues pour prolonger l’identité visuelle.</p>
+      <div class="section-contenu">
+        <div class="galerie galerie--cartes">
+          <button type="button" class="vignette" data-grand="../assets/projects/Communication,%20design%20et%20direction%20artistique/PRINT%20DESIGN/carte-postales/id%C3%A9e%20cartesv%20postales-04.jpg"><img src="../assets/vignettes/cartes-postales/idee-cartesv-postales-04.webp" width="720" height="370" alt="Print System — carte postale 1" loading="lazy" decoding="async"></button>
+          <button type="button" class="vignette" data-grand="../assets/projects/Communication,%20design%20et%20direction%20artistique/PRINT%20DESIGN/carte-postales/id%C3%A9e%20cartesv%20postales-05.jpg"><img src="../assets/vignettes/cartes-postales/idee-cartesv-postales-05.webp" width="720" height="370" alt="Print System — carte postale 2" loading="lazy" decoding="async"></button>
+          <button type="button" class="vignette" data-grand="../assets/projects/Communication,%20design%20et%20direction%20artistique/PRINT%20DESIGN/carte-postales/id%C3%A9e%20cartesv%20postales-08.jpg"><img src="../assets/vignettes/cartes-postales/idee-cartesv-postales-08.webp" width="720" height="370" alt="Print System — carte postale 3" loading="lazy" decoding="async"></button>
+          <button type="button" class="vignette" data-grand="../assets/projects/Communication,%20design%20et%20direction%20artistique/PRINT%20DESIGN/carte-postales/id%C3%A9e%20cartesv%20postales-09.jpg"><img src="../assets/vignettes/cartes-postales/idee-cartesv-postales-09.webp" width="720" height="370" alt="Print System — carte postale 4" loading="lazy" decoding="async"></button>
+          <button type="button" class="vignette" data-grand="../assets/projects/Communication,%20design%20et%20direction%20artistique/PRINT%20DESIGN/carte-postales/id%C3%A9e%20cartesv%20postales-10.jpg"><img src="../assets/vignettes/cartes-postales/idee-cartesv-postales-10.webp" width="720" height="370" alt="Print System — carte postale 5" loading="lazy" decoding="async"></button>
+          <button type="button" class="vignette" data-grand="../assets/projects/Communication,%20design%20et%20direction%20artistique/PRINT%20DESIGN/carte-postales/id%C3%A9e%20cartesv%20postales-11.jpg"><img src="../assets/vignettes/cartes-postales/idee-cartesv-postales-11.webp" width="720" height="370" alt="Print System — carte postale 6" loading="lazy" decoding="async"></button>
+          <button type="button" class="vignette" data-grand="../assets/projects/Communication,%20design%20et%20direction%20artistique/PRINT%20DESIGN/carte-postales/id%C3%A9e%20cartesv%20postales-12.jpg"><img src="../assets/vignettes/cartes-postales/idee-cartesv-postales-12.webp" width="720" height="370" alt="Print System — carte postale 7" loading="lazy" decoding="async"></button>
+          <button type="button" class="vignette" data-grand="../assets/projects/Communication,%20design%20et%20direction%20artistique/PRINT%20DESIGN/carte-postales/id%C3%A9e%20cartesv%20postales-13.jpg"><img src="../assets/vignettes/cartes-postales/idee-cartesv-postales-13.webp" width="720" height="370" alt="Print System — carte postale 8" loading="lazy" decoding="async"></button>
+          <button type="button" class="vignette" data-grand="../assets/projects/Communication,%20design%20et%20direction%20artistique/PRINT%20DESIGN/carte-postales/id%C3%A9e%20cartesv%20postales-14.jpg"><img src="../assets/vignettes/cartes-postales/idee-cartesv-postales-14.webp" width="720" height="370" alt="Print System — carte postale 9" loading="lazy" decoding="async"></button>
+          <button type="button" class="vignette" data-grand="../assets/projects/Communication,%20design%20et%20direction%20artistique/PRINT%20DESIGN/carte-postales/id%C3%A9e%20cartesv%20postales-15.jpg"><img src="../assets/vignettes/cartes-postales/idee-cartesv-postales-15.webp" width="720" height="370" alt="Print System — carte postale 10" loading="lazy" decoding="async"></button>
+          <button type="button" class="vignette" data-grand="../assets/projects/Communication,%20design%20et%20direction%20artistique/PRINT%20DESIGN/carte-postales/id%C3%A9e%20cartesv%20postales-16.jpg"><img src="../assets/vignettes/cartes-postales/idee-cartesv-postales-16.webp" width="720" height="370" alt="Print System — carte postale 11" loading="lazy" decoding="async"></button>
+          <button type="button" class="vignette" data-grand="../assets/projects/Communication,%20design%20et%20direction%20artistique/PRINT%20DESIGN/carte-postales/id%C3%A9e%20cartesv%20postales-17.jpg"><img src="../assets/vignettes/cartes-postales/idee-cartesv-postales-17.webp" width="720" height="370" alt="Print System — carte postale 12" loading="lazy" decoding="async"></button>
+        </div>
+      </div>
+    </section>
+    <section id="calendriers" class="section section--bleue" aria-labelledby="titre-calendriers">
+      <h2 id="titre-calendriers" class="section-titre">Calendriers <small>Imprimerie Print System</small></h2>
+      <div class="section-contenu">
+        <div class="affiches">
+          <button type="button" class="vignette" data-grand="../assets/projects/Communication,%20design%20et%20direction%20artistique/PRINT%20DESIGN/illustration/calendrier/calendrier-01.jpg"><img src="../assets/vignettes/calendriers/calendrier-01.webp" width="720" height="1018" alt="Print System — calendrier 1" loading="lazy" decoding="async"></button>
+          <button type="button" class="vignette" data-grand="../assets/projects/Communication,%20design%20et%20direction%20artistique/PRINT%20DESIGN/illustration/calendrier/calendrier-02.jpg"><img src="../assets/vignettes/calendriers/calendrier-02.webp" width="720" height="1018" alt="Print System — calendrier 2" loading="lazy" decoding="async"></button>
+          <div class="texte"><h3 class="accroche">Calendriers illustrés</h3><p>Illustrations et compositions déclinées pour un calendrier.</p></div>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <footer class="footer">
-    <div class="footer-columns">
-      <div class="footer-col"><h4>Projets</h4><a href="../domaines/motiondesign.html">Motion design</a><a href="../domaines/communication.html">Communication, design et direction artistique</a><a href="../domaines/koda.html">Koda</a></div>
-      <div class="footer-col"><h4>Pages</h4><a href="../quisuisje.html">À propos</a><a href="../cv.html">CV</a></div>
-      <div class="footer-col"><h4>Contact</h4><a href="mailto:bordeaux.lisabruno@gmail.com">bordeaux.lisabruno@gmail.com</a></div>
+  <footer class="barre barre--pied">
+    <div class="barre-contenu">
+      <a class="marque" href="../index.html" aria-label="Lisa Bruno, accueil"><span class="marque-carre" aria-hidden="true">LB</span><span class="marque-nom">Lisa Bruno</span></a>
+      <nav class="barre-menu" aria-label="Contact et réseaux">
+        <a href="https://www.instagram.com/lisopya.studio/" target="_blank" rel="noopener noreferrer" aria-label="Instagram : lisopya.studio">lisopya.studio</a>
+        <a href="tel:0631019449">06.31.01.94.49</a>
+        <a href="mailto:bordeaux.lisabruno@gmail.com" aria-label="E-mail : bordeaux.lisabruno@gmail.com">E-mail</a>
+        <a href="../index.html#qui-suis-je">À propos</a>
+      </nav>
+      <div class="barre-actions">
+        <a href="../cv.html">CV</a>
+        <a href="../contact.html">Contact</a>
+      </div>
     </div>
   </footer>
 </body>

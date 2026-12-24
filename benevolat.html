@@ -4,63 +4,64 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Bénévolat - Portfolio Lisa Bruno</title>
+  <meta name="description" content="Engagements bénévoles de Lisa Bruno : Team Divergentes, Koda, ANJ et Sunrise studio.">
   <link rel="stylesheet" href="styles/style.css">
   <link rel="stylesheet" href="styles/header.css">
-  <link rel="stylesheet" href="styles/footer.css">
-  <link rel="stylesheet" href="styles/domaines.css">
-  <link rel="stylesheet" href="styles/theme.css">
+  <link rel="stylesheet" href="styles/sections.css">
 </head>
 <body>
   <a class="skip-link" href="#contenu-principal">Aller au contenu principal</a>
-  <header class="topbar">
-    <div class="brand"><a href="index.html" class="brand-mark" aria-label="Accueil - Lisa Bruno"></a></div>
-    <nav class="nav-links" aria-label="Navigation principale">
-      <a href="index.html">Accueil</a>
-      <details class="nav-dropdown">
-        <summary>Projets</summary>
-        <div class="dropdown-menu">
-          <a href="domaines/motiondesign.html">Motion design</a>
-          <a href="domaines/communication.html">Communication, design et direction artistique</a>
-        </div>
-      </details>
-      <details class="nav-dropdown">
-        <summary>Bénévolat</summary>
-        <div class="dropdown-menu">
-          <a href="benevolat.html">Team Divergentes</a>
-          <a href="domaines/koda.html">Koda</a>
-          <a href="benevolat.html">ANJ</a>
-          <a href="benevolat.html">Sunrise studio</a>
-        </div>
-      </details>
-      <a href="quisuisje.html">À propos</a>
-      <a href="cv.html" class="site-cv-button">CV</a>
-      <a class="site-contact-button" href="contact.html">Me contacter</a>
-    </nav>
+
+  <header class="barre barre--tete">
+    <div class="barre-contenu">
+      <a class="marque" href="index.html" aria-label="Lisa Bruno, accueil"><span class="marque-carre" aria-hidden="true">LB</span><span class="marque-nom">Lisa Bruno</span></a>
+      <nav class="barre-menu" aria-label="Navigation principale">
+        <a href="domaines/motiondesign.html">Motion design</a>
+        <a href="domaines/communication.html">Graphisme</a>
+        <a href="domaines/identites-visuelles.html">Identités</a>
+        <a href="benevolat.html" aria-current="page">Bénévolat</a>
+      </nav>
+      <div class="barre-actions">
+        <a href="cv.html">CV</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
   </header>
 
-  <main id="contenu-principal" class="domain-container">
-    <section class="domain-hero" aria-labelledby="titre-benevolat-temporaire">
-      <span class="article-tag">Projets bénévoles</span>
-      <h1 id="titre-benevolat-temporaire">Les projets arrivent !</h1>
+  <main id="contenu-principal">
+    <section class="ouverture">
+      <div class="ouverture-contenu">
+        <p class="ouverture-accroche">Créer, aussi ensemble.</p>
+        <p class="ouverture-texte">Collectif &amp; engagement</p>
+      </div>
+      <h1 class="grand-titre">Bénévolat</h1>
+    </section>
+
+    <section id="projets" class="section section--bleue" aria-labelledby="titre-projets">
+      <h2 id="titre-projets" class="section-titre">Projets bénévoles</h2>
+      <div class="section-contenu">
+        <div class="cartes">
+          <div class="carte carte--moitie"><h3>Team Divergentes</h3><p>Motion designer et graphiste</p><span class="carte-appel">Les projets arrivent !</span></div>
+          <a class="carte carte--moitie" href="domaines/koda.html"><h3>Koda</h3><p>Motion designer et graphiste</p><span class="carte-appel">Voir le projet →</span></a>
+          <div class="carte carte--moitie"><h3>ANJ</h3><p>Motion designer et communicante</p><span class="carte-appel">Les projets arrivent !</span></div>
+          <div class="carte carte--moitie"><h3>Sunrise studio</h3><p>Graphiste jeu vidéo, motion designer et communicante</p><span class="carte-appel">Les projets arrivent !</span></div>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="footer-columns">
-      <div class="footer-col">
-        <h4>Projets</h4>
-        <a href="projets.html">Tous les projets</a>
-        <a href="domaines/motiondesign.html">Motion Design</a>
-        <a href="domaines/communication.html">Communication, design et direction artistique</a>
-      </div>
-      <div class="footer-col">
-        <h4>Pages</h4>
-        <a href="quisuisje.html">À propos</a>
+  <footer class="barre barre--pied">
+    <div class="barre-contenu">
+      <a class="marque" href="index.html" aria-label="Lisa Bruno, accueil"><span class="marque-carre" aria-hidden="true">LB</span><span class="marque-nom">Lisa Bruno</span></a>
+      <nav class="barre-menu" aria-label="Contact et réseaux">
+        <a href="https://www.instagram.com/lisopya.studio/" target="_blank" rel="noopener noreferrer" aria-label="Instagram : lisopya.studio">lisopya.studio</a>
+        <a href="tel:0631019449">06.31.01.94.49</a>
+        <a href="mailto:bordeaux.lisabruno@gmail.com" aria-label="E-mail : bordeaux.lisabruno@gmail.com">E-mail</a>
+        <a href="index.html#qui-suis-je">À propos</a>
+      </nav>
+      <div class="barre-actions">
         <a href="cv.html">CV</a>
-      </div>
-      <div class="footer-col">
-        <h4>Contact</h4>
-        <a href="mailto:bordeaux.lisabruno@gmail.com">bordeaux.lisabruno@gmail.com</a>
+        <a href="contact.html">Contact</a>
       </div>
     </div>
   </footer>

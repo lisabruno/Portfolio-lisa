@@ -4,117 +4,66 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Me contacter - Lisa Bruno</title>
+  <meta name="description" content="E-mail, téléphone et Instagram de Lisa Bruno.">
   <link rel="stylesheet" href="styles/style.css">
   <link rel="stylesheet" href="styles/header.css">
-  <link rel="stylesheet" href="styles/contact.css">
-  <link rel="stylesheet" href="styles/footer.css">
-  <link rel="stylesheet" href="styles/theme.css">
+  <link rel="stylesheet" href="styles/sections.css">
 </head>
 <body>
   <a class="skip-link" href="#contenu-principal">Aller au contenu principal</a>
-  <header class="topbar">
-    <div class="brand">
-      <a href="index.html" class="brand-mark" aria-label="Accueil"></a>
+
+  <header class="barre barre--tete">
+    <div class="barre-contenu">
+      <a class="marque" href="index.html" aria-label="Lisa Bruno, accueil"><span class="marque-carre" aria-hidden="true">LB</span><span class="marque-nom">Lisa Bruno</span></a>
+      <nav class="barre-menu" aria-label="Navigation principale">
+        <a href="domaines/motiondesign.html">Motion design</a>
+        <a href="domaines/communication.html">Graphisme</a>
+        <a href="domaines/identites-visuelles.html">Identités</a>
+        <a href="benevolat.html">Bénévolat</a>
+      </nav>
+      <div class="barre-actions">
+        <a href="cv.html">CV</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </div>
     </div>
-    <nav class="nav-links" aria-label="Navigation principale">
-      <a href="index.html">Accueil</a>
-      <details class="nav-dropdown">
-        <summary>Projets</summary>
-        <div class="dropdown-menu">
-          <a href="domaines/motiondesign.html">Motion design</a>
-          <a href="domaines/communication.html">Communication, design et direction artistique</a>
-        </div>
-      </details>
-      <details class="nav-dropdown">
-        <summary>Bénévolat</summary>
-        <div class="dropdown-menu">
-          <a href="benevolat.html">Team Divergentes</a>
-          <a href="domaines/koda.html">Koda</a>
-          <a href="benevolat.html">ANJ</a>
-          <a href="benevolat.html">Sunrise studio</a>
-        </div>
-      </details>
-      <a href="quisuisje.html">À propos</a>
-      <a href="cv.html" class="site-cv-button">CV</a>
-      <a href="contact.html" class="site-contact-button active" aria-current="page">Me contacter</a>
-    </nav>
   </header>
 
-  <main id="contenu-principal" class="contact-page">
-    <section class="contact-hero">
-      <div class="contact-hero-copy">
-        <span class="article-tag">Contact</span>
-        <h1>Parlons de<br><span>votre projet.</span></h1>
-        <p>Une idée, une question ou une opportunité ? Écrivons la suite ensemble.</p>
+  <main id="contenu-principal">
+    <section class="ouverture">
+      <div class="ouverture-contenu">
+        <p class="ouverture-accroche">Parlons de votre projet.</p>
+        <p class="ouverture-texte">Une idée, une question ou une opportunité ? Écrivons la suite ensemble.</p>
       </div>
-      <div class="contact-orbit" aria-hidden="true">
-        <span class="contact-orbit-ring"></span>
-        <span class="contact-orbit-planet"></span>
-        <span class="contact-orbit-moon"></span>
-        <span class="contact-orbit-star">✦</span>
-      </div>
+      <h1 class="grand-titre">Contact</h1>
     </section>
 
-    <section class="contact-details contact-details-large" aria-label="Coordonnées de Lisa Bruno">
-      <h2>Mes coordonnées</h2>
-      <ul class="contact-list">
-        <li>
-          <span class="contact-index" aria-hidden="true">01</span>
-          <div class="contact-item-details">
-            <strong>E-mail</strong>
-            <a href="mailto:bordeaux.lisabruno@gmail.com">bordeaux.lisabruno@gmail.com</a>
-          </div>
-          <span class="contact-item-arrow" aria-hidden="true">↗</span>
-        </li>
-        <li>
-          <span class="contact-index" aria-hidden="true">02</span>
-          <div class="contact-item-details">
-            <strong>Téléphone</strong>
-            <a href="tel:0631019449">06.31.01.94.49</a>
-          </div>
-          <span class="contact-item-arrow" aria-hidden="true">↗</span>
-        </li>
-        <li>
-          <span class="contact-index" aria-hidden="true">03</span>
-          <div class="contact-item-details">
-            <strong>Instagram</strong>
-            <a href="https://www.instagram.com/lisopya.studio/" target="_blank" rel="noopener noreferrer">@lisopya.studio</a>
-          </div>
-          <span class="contact-item-arrow" aria-hidden="true">↗</span>
-        </li>
-        <li>
-          <span class="contact-index" aria-hidden="true">04</span>
-          <div class="contact-item-details">
-            <strong>Site portfolio</strong>
-            <a href="https://lisabruno.github.io/Portfolio-Lisa-Bruno" target="_blank" rel="noopener noreferrer">lisabruno.github.io/Portfolio-Lisa-Bruno</a>
-          </div>
-          <span class="contact-item-arrow" aria-hidden="true">↗</span>
-        </li>
-      </ul>
+    <section id="coordonnees" class="section section--bleue" aria-labelledby="titre-coordonnees">
+      <h2 id="titre-coordonnees" class="section-titre">Mes coordonnées</h2>
+      <div class="section-contenu">
+        <div class="pastilles coordonnees">
+          <a href="mailto:bordeaux.lisabruno@gmail.com"><strong>E-mail</strong>bordeaux.lisabruno@gmail.com</a>
+          <a href="tel:0631019449"><strong>Téléphone</strong>06.31.01.94.49</a>
+          <a href="https://www.instagram.com/lisopya.studio/" target="_blank" rel="noopener noreferrer"><strong>Instagram</strong>@lisopya.studio</a>
+          <a href="https://lisabruno.fr" target="_blank" rel="noopener noreferrer"><strong>Site portfolio</strong>lisabruno.fr</a>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="footer-columns">
-      <div class="footer-col">
-        <h4>Projets</h4>
-        <a href="domaines/motiondesign.html">Motion Design</a>
-        <a href="domaines/communication.html">Communication, design et direction artistique</a>
-        <a href="domaines/koda.html">Koda</a>
-      </div>
-      <div class="footer-col">
-        <h4>Pages</h4>
-        <a href="quisuisje.html">À propos</a>
-        <a href="cv.html">CV</a>
-      </div>
-      <div class="footer-col">
-        <h4>Contact</h4>
-        <a href="https://www.instagram.com/lisopya.studio/" target="_blank" rel="noopener noreferrer">Instagram : lisopya.studio</a>
+  <footer class="barre barre--pied">
+    <div class="barre-contenu">
+      <a class="marque" href="index.html" aria-label="Lisa Bruno, accueil"><span class="marque-carre" aria-hidden="true">LB</span><span class="marque-nom">Lisa Bruno</span></a>
+      <nav class="barre-menu" aria-label="Contact et réseaux">
+        <a href="https://www.instagram.com/lisopya.studio/" target="_blank" rel="noopener noreferrer" aria-label="Instagram : lisopya.studio">lisopya.studio</a>
         <a href="tel:0631019449">06.31.01.94.49</a>
-        <a href="mailto:bordeaux.lisabruno@gmail.com">bordeaux.lisabruno@gmail.com</a>
+        <a href="mailto:bordeaux.lisabruno@gmail.com" aria-label="E-mail : bordeaux.lisabruno@gmail.com">E-mail</a>
+        <a href="index.html#qui-suis-je">À propos</a>
+      </nav>
+      <div class="barre-actions">
+        <a href="cv.html">CV</a>
+        <a href="contact.html" aria-current="page">Contact</a>
       </div>
     </div>
   </footer>
-
 </body>
 </html>
